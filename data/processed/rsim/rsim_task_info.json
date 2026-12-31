@@ -1,0 +1,492 @@
+{
+  "Target_109": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 17,
+    "n_total": 22,
+    "rna_name": "HIV-1 FSS RNA; 5-fold excess tRNA",
+    "source": "RSIMA",
+    "pdK_mean": 6.199905891578103,
+    "pdK_std": 1.4153114139934055
+  },
+  "Target_346": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 6,
+    "n_total": 11,
+    "rna_name": "(5'CAG/3'GUC) x1",
+    "source": "RSIMA",
+    "pdK_mean": 5.690806050291915,
+    "pdK_std": 0.38258594793156125
+  },
+  "Target_74": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 2,
+    "n_total": 7,
+    "rna_name": "Guanine riboswitch",
+    "source": "RSIMA",
+    "pdK_mean": 7.34277260451009,
+    "pdK_std": 0.6444749301377133
+  },
+  "Target_407": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 7,
+    "n_total": 12,
+    "rna_name": "E. coli transglycosidase mRNA",
+    "source": "RSIMA",
+    "pdK_mean": 5.353685021743835,
+    "pdK_std": 0.4737053194036943
+  },
+  "Target_100": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 13,
+    "n_total": 18,
+    "rna_name": "50S subunit",
+    "source": "RSIMA",
+    "pdK_mean": 7.03423818465958,
+    "pdK_std": 1.6219441359709865
+  },
+  "Target_352": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 2,
+    "n_total": 7,
+    "rna_name": "Fusibacterium ulcerans ZTP riboswitch",
+    "source": "RSIMA",
+    "pdK_mean": 5.477863480131447,
+    "pdK_std": 0.8865441276567659
+  },
+  "Target_19": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 74,
+    "n_total": 79,
+    "rna_name": "HIV-1 TAR RNA",
+    "source": "RSIMA",
+    "pdK_mean": 4.797290865382289,
+    "pdK_std": 1.6076132225440984
+  },
+  "Target_265": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 21,
+    "n_total": 26,
+    "rna_name": "miR-21 hairpin",
+    "source": "RSIMA",
+    "pdK_mean": 5.629094412212935,
+    "pdK_std": 0.29773621090175256
+  },
+  "Target_78": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 1,
+    "n_total": 6,
+    "rna_name": "B.subtilis lysine riboswitch",
+    "source": "RSIMA",
+    "pdK_mean": 5.4371371848756125,
+    "pdK_std": 0.7199248720487721
+  },
+  "Target_409": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 5,
+    "n_total": 10,
+    "rna_name": "HIV protease active site (PAS) mRNA",
+    "source": "RSIMA",
+    "pdK_mean": 5.418727277722175,
+    "pdK_std": 0.4626685470472362
+  },
+  "Target_259": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 22,
+    "n_total": 27,
+    "rna_name": "NRAS G4 motif",
+    "source": "RSIMA",
+    "pdK_mean": 5.497424270255867,
+    "pdK_std": 1.026653927589652
+  },
+  "Target_169": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 1,
+    "n_total": 6,
+    "rna_name": "r(CGG)12",
+    "source": "RSIMA",
+    "pdK_mean": 6.191220810280235,
+    "pdK_std": 0.7633458269545462
+  },
+  "Target_227": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "miR-21",
+    "source": "RSIMA",
+    "pdK_mean": 6.00558931168349,
+    "pdK_std": 0.810173452101869
+  },
+  "Target_198": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 3,
+    "n_total": 8,
+    "rna_name": "DDPAC MAPT A Bulge",
+    "source": "RSIMA",
+    "pdK_mean": 5.01458660277263,
+    "pdK_std": 0.2577077187458528
+  },
+  "Target_345": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 6,
+    "n_total": 11,
+    "rna_name": "(5'CGG/3'GGC) x1",
+    "source": "RSIMA",
+    "pdK_mean": 6.05080213090676,
+    "pdK_std": 0.4765367839034544
+  },
+  "Target_445": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "TS mRNA Construct_4",
+    "source": "RSIMA",
+    "pdK_mean": 5.864972360144778,
+    "pdK_std": 0.21782682277822077
+  },
+  "Target_284": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 8,
+    "n_total": 13,
+    "rna_name": "SMN2 pre-mRNA GA-rich sequence",
+    "source": "RSIMA",
+    "pdK_mean": 4.54806563822433,
+    "pdK_std": 0.4160707412598566
+  },
+  "Target_69": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 3,
+    "n_total": 8,
+    "rna_name": "ADENINE RIBOSWITCH",
+    "source": "RSIMA",
+    "pdK_mean": 5.672613333671658,
+    "pdK_std": 1.775226813175701
+  },
+  "Target_97": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 1,
+    "n_total": 6,
+    "rna_name": "decoding region 16SrRNA",
+    "source": "RSIMA",
+    "pdK_mean": 6.095275349200805,
+    "pdK_std": 0.5716418561731869
+  },
+  "Target_99": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 8,
+    "n_total": 13,
+    "rna_name": "Bacterial 70S ribosome",
+    "source": "RSIMA",
+    "pdK_mean": 7.056528780144843,
+    "pdK_std": 1.8455989035285214
+  },
+  "Target_32": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "TCT8-4 RNA Aptamer",
+    "source": "RSIMA",
+    "pdK_mean": 4.407079335410785,
+    "pdK_std": 1.4726592245711319
+  },
+  "Target_64": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 10,
+    "n_total": 15,
+    "rna_name": "Bcr-Abl m-RNA",
+    "source": "RSIMA",
+    "pdK_mean": 4.929958393399281,
+    "pdK_std": 0.6095511521244253
+  },
+  "Target_3": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 225,
+    "n_total": 230,
+    "rna_name": "A-site 16S rRNA_E_coli (1)",
+    "source": "RSIMA",
+    "pdK_mean": 4.5566004274881715,
+    "pdK_std": 1.3761093209960755
+  },
+  "Target_267": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 9,
+    "n_total": 14,
+    "rna_name": "Pre-miR-373",
+    "source": "RSIMA",
+    "pdK_mean": 4.27823908477058,
+    "pdK_std": 0.5634170941595831
+  },
+  "Target_127": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 6,
+    "n_total": 11,
+    "rna_name": "SLI of Rep A",
+    "source": "RSIMA",
+    "pdK_mean": 6.802954292435654,
+    "pdK_std": 0.739582569104661
+  },
+  "Target_188": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "HIV-1 FSS DNA",
+    "source": "RSIMA",
+    "pdK_mean": 6.62071749109727,
+    "pdK_std": 0.5074444967781836
+  },
+  "Target_65": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 10,
+    "n_total": 15,
+    "rna_name": "PAX3-FKHR m-RNA",
+    "source": "RSIMA",
+    "pdK_mean": 4.835321163231158,
+    "pdK_std": 0.6140564247824039
+  },
+  "Target_167": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 3,
+    "n_total": 8,
+    "rna_name": "r(CUG)12",
+    "source": "RSIMA",
+    "pdK_mean": 5.824515605011326,
+    "pdK_std": 1.0070135726922953
+  },
+  "Target_446": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "TS mRNA Construct_5",
+    "source": "RSIMA",
+    "pdK_mean": 5.726697231076636,
+    "pdK_std": 0.1945407098874176
+  },
+  "Target_149": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 5,
+    "n_total": 10,
+    "rna_name": "Double stranded RNA seq",
+    "source": "RSIMA",
+    "pdK_mean": 4.823987188088016,
+    "pdK_std": 0.8363347611961849
+  },
+  "Target_20": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 1,
+    "n_total": 6,
+    "rna_name": "RNA_Str_HIV-2 TAR",
+    "source": "RSIMA",
+    "pdK_mean": 4.93172334070453,
+    "pdK_std": 0.11005306111580744
+  },
+  "Target_283": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 7,
+    "n_total": 12,
+    "rna_name": "Oligonucleotide 4",
+    "source": "RSIMA",
+    "pdK_mean": 4.568452068875873,
+    "pdK_std": 0.6098852140542539
+  },
+  "Target_443": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "C19U,G20A SLI_mutant",
+    "source": "RSIMA",
+    "pdK_mean": 7.111486543602311,
+    "pdK_std": 0.29551564669819336
+  },
+  "Target_410": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 6,
+    "n_total": 11,
+    "rna_name": "human tyrosine sulfotransferase mRNA",
+    "source": "RSIMA",
+    "pdK_mean": 5.02537438130838,
+    "pdK_std": 0.6852626732821573
+  },
+  "Target_66": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 11,
+    "n_total": 16,
+    "rna_name": "HCV IRES Domain IIId",
+    "source": "RSIMA",
+    "pdK_mean": 5.7406220471217315,
+    "pdK_std": 0.48062891912350886
+  },
+  "Target_146": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 29,
+    "n_total": 34,
+    "rna_name": "HIV-1 genomic SL3 rna",
+    "source": "RSIMA",
+    "pdK_mean": 5.067356853776148,
+    "pdK_std": 0.8929386119602443
+  },
+  "Target_408": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 7,
+    "n_total": 12,
+    "rna_name": "HCV IRES Domain Iib",
+    "source": "RSIMA",
+    "pdK_mean": 5.548286413565278,
+    "pdK_std": 0.5078892204043934
+  },
+  "Target_442": {
+    "split": "train",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "G17A,G18A SLI_mutant",
+    "source": "RSIMA",
+    "pdK_mean": 7.114302683473544,
+    "pdK_std": 0.27506418202246635
+  },
+  "Target_63": {
+    "split": "val",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "Thymidylate synthase m-RNA",
+    "source": "RSIMA",
+    "pdK_mean": 5.88094913851616,
+    "pdK_std": 0.23429339295975196
+  },
+  "Target_444": {
+    "split": "val",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "G21A,A22G SLI_mutant",
+    "source": "RSIMA",
+    "pdK_mean": 7.028678639230024,
+    "pdK_std": 0.3098266691614391
+  },
+  "Target_142": {
+    "split": "val",
+    "n_support": 5,
+    "n_query": 6,
+    "n_total": 11,
+    "rna_name": "Spiegelmer L-A42d RNA (58 mer)",
+    "source": "RSIMA",
+    "pdK_mean": 3.412394892353559,
+    "pdK_std": 1.6885158748805387
+  },
+  "Target_147": {
+    "split": "val",
+    "n_support": 5,
+    "n_query": 2,
+    "n_total": 7,
+    "rna_name": "Antiterminator model RNA AM1A",
+    "source": "RSIMA",
+    "pdK_mean": 5.294883097883253,
+    "pdK_std": 0.4226953022154409
+  },
+  "Target_112": {
+    "split": "val",
+    "n_support": 5,
+    "n_query": 3,
+    "n_total": 8,
+    "rna_name": "T box antiterminator RNA",
+    "source": "RSIMA",
+    "pdK_mean": 3.9294868737405526,
+    "pdK_std": 0.6650712064225991
+  },
+  "Target_150": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 5,
+    "n_total": 10,
+    "rna_name": "single stranded RNA seq",
+    "source": "RSIMA",
+    "pdK_mean": 4.84953835785209,
+    "pdK_std": 0.8270471536327086
+  },
+  "Target_282": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 7,
+    "n_total": 12,
+    "rna_name": "Oligonucleotide 3",
+    "source": "RSIMA",
+    "pdK_mean": 4.540027183171401,
+    "pdK_std": 0.594187578439797
+  },
+  "Target_266": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 23,
+    "n_total": 28,
+    "rna_name": "Pre-miR-372",
+    "source": "RSIMA",
+    "pdK_mean": 4.387281272274953,
+    "pdK_std": 0.9776406061771009
+  },
+  "Target_411": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 5,
+    "n_total": 10,
+    "rna_name": "Tetracycline riboswitch",
+    "source": "RSIMA",
+    "pdK_mean": 8.156732775776717,
+    "pdK_std": 0.9529600760575423
+  },
+  "Target_80": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 7,
+    "n_total": 12,
+    "rna_name": "RRE-RNA",
+    "source": "RSIMA",
+    "pdK_mean": 5.590816259215679,
+    "pdK_std": 0.9916875311884881
+  },
+  "Target_441": {
+    "split": "test",
+    "n_support": 5,
+    "n_query": 4,
+    "n_total": 9,
+    "rna_name": "U15C,U16C SLI_mutant",
+    "source": "RSIMA",
+    "pdK_mean": 7.06316327764127,
+    "pdK_std": 0.2928844216198909
+  }
+}

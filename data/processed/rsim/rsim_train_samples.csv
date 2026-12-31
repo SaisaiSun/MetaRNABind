@@ -1,0 +1,661 @@
+target_rna_id,target_rna_name,molecule_id,molecule_name,pKd,set_type
+Target_109,HIV-1 FSS RNA,Target_lig_693,DB213,3.44369749923271,support
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1222,Butamben,4.40450377817443,support
+Target_109,HIV-1 FSS RNA,Target_lig_654,Compound 4E,8.30102999566398,support
+Target_109,HIV-1 FSS RNA,Target_lig_652,DCC 4 (2012),7.180456064458129,support
+Target_109,HIV-1 FSS RNA,Target_lig_653,DCC 11 (2012),5.69897000433602,support
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_495,guanidinoneomycin_B,8.0,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1221,Cinchonidine,3.71399287792053,query
+Target_109,HIV-1 FSS RNA,Target_lig_649,Bisamidinium 2,3.69897000433602,query
+Target_109,HIV-1 FSS RNA; 5-fold excess tRNA,Target_lig_659,DCC 4 (2017),7.207608310501749,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1225,ethylquinoline_carboxamide derivative 3,6.18708664335714,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1226,ethylquinoline_carboxamide derivative 4,5.847711655616941,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1224,ethylquinoline_carboxamide derivative 2,6.36653154442041,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1223,Idarubicin,5.04095860767891,query
+Target_109,HIV-1 FSS RNA; 5-fold excess tRNA,Target_lig_660,DCC 5 (2017),7.508638306165731,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1229,Dicarba_derivative_8,6.32790214206428,query
+Target_109,HIV-1 FSS RNA; 5-fold excess tRNA,Target_lig_658,DCC 3 (2017),7.49485002168009,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1227,ethylquinoline_carboxamide derivative 5,6.6382721639824105,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_497,ethylquinoline_carboxamide derivative,6.455931955649719,query
+Target_109,HIV-1 FSS RNA,Target_lig_655,DCC 5 (2012),7.050609993355089,query
+Target_109,HIV-1 FSS RNA,Target_lig_661,DCC 7 (2017),7.79588001734408,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_496,doxorubicin,5.55284196865778,query
+Target_109,HIV-1FRAMESHIFT STEM LOOP STRUCTURE,Target_lig_1230,Dicarba_derivative_9,6.481486060122111,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_957,B5,5.82390874094432,support
+Target_346,(5'CAG/3'GUC) x1,Target_lig_1041,B10,5.387216143280259,support
+Target_346,(5'CAG/3'GUC) x1,Target_lig_1040,B9,5.318758762624411,support
+Target_346,(5'CAG/3'GUC) x1,Target_lig_246,B3,5.85387196432176,support
+Target_346,(5'CAG/3'GUC) x1,Target_lig_697,B7,5.721246399047169,support
+Target_346,(5'CAG/3'GUC) x1,Target_lig_1035,B4,5.309803919971491,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_716,B1,5.44369749923271,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_693,B2,6.4317982759330095,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_1039,B8,6.15490195998574,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_1042,B11,5.267606240177031,query
+Target_346,(5'CAG/3'GUC) x1,Target_lig_696,B6,5.88605664769316,query
+Target_74,Guanine riboswitch,Target_lig_165,Adenine,6.328827157284921,support
+Target_74,Guanine riboswitch,Target_lig_169,"2,4-diaminopurine",7.769551078621731,support
+Target_74,Guanine riboswitch,Target_lig_250,"2,5,6-TRIAMINO-PYRIMIDINE-4-ONE",7.0,support
+Target_74,"xpt-pbuX Guanine Riboswitch, B. Subtilis",Target_lig_665,2-Amino-N6-Hydroxyadenine,7.69897000433602,support
+Target_74,Guanine Riboswitch,Target_lig_1255,PC1,7.0,support
+Target_74,Guanine riboswitch,Target_lig_248,GUANINE,8.30102999566398,query
+Target_74,Guanine riboswitch,Target_lig_162,Hypoxanthine,7.30102999566398,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_1160,Compd 38,6.0,support
+Target_407,E. coli transglycosidase mRNA,Target_lig_1158,Compd 35,5.309803919971491,support
+Target_407,E. coli transglycosidase mRNA,Target_lig_1159,Compd 37,4.85387196432176,support
+Target_407,E. coli transglycosidase mRNA,Target_lig_1156,Compd 33,5.744727494896691,support
+Target_407,E. coli transglycosidase mRNA,Target_lig_1251,Neomycin B,5.55284196865778,support
+Target_407,E. coli transglycosidase mRNA,Target_lig_1157,Compd 34,6.207608310501749,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_10,sisomicin,4.92081875395238,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_1281,Compd 40,5.09691001300806,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_540,Tobramycin,4.721246399047169,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_1163,Compd 36,5.27572413039921,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_1282,Compd 42,5.602059991327961,query
+Target_407,E. coli transglycosidase mRNA,Target_lig_1155,Compd 32,4.958607314841769,query
+Target_100,50S A-site for puromycin,Target_lig_312,Puromycin,3.3187587626244106,support
+Target_100,50S SB571519,Target_lig_335,SB-571519,7.95467702121334,support
+Target_100,50S ribosome (Virginiamycin M),Target_lig_1113,Virginiamycin M,5.09691001300806,support
+Target_100,50S subunit,Target_lig_233,Eryrthromycin,8.11350927482752,support
+Target_100,50S subunit,Target_lig_1145,Josamycin,8.08884239126002,support
+Target_100,50S ribosome (CLINDAMYCIN),Target_lig_1175,Lincomycin,5.30102999566398,query
+Target_100,Large subunit (TELITHROMYCIN),Target_lig_317,Telithromycin,8.88605664769316,query
+Target_100,50S exit tunnel for SPIRAMYCIN A,Target_lig_315,Spiramycin A,5.744727494896691,query
+Target_100,50S subunit,Target_lig_223,Azithromycin,8.42021640338319,query
+Target_100,Exit tunnel for TYLOSIN,Target_lig_320,Tylosin,8.56066730616974,query
+Target_100,50S ribosome (Virginiamycin M),Target_lig_1176,Virginiamycin S,6.397940008672039,query
+Target_100,50S SB 280080,Target_lig_334,SB-280080,8.1249387366083,query
+Target_100,50S subunit,Target_lig_229,Streptogramin_B,7.22914798835786,query
+Target_100,50S subunit,Target_lig_228,Chloramphenicol,5.69897000433602,query
+Target_100,50S subunit,Target_lig_1144,Kitasamycin,8.17069622716898,query
+Target_100,50S ribosome (CLINDAMYCIN),Target_lig_324,Clindamycin,5.09691001300806,query
+Target_100,50S subunit,Target_lig_1146,Rokitamycin,7.71331903064507,query
+Target_100,large ribosomal subunit from Deinococcus radiodurans,Target_lig_313,Retapamulin,8.69897000433602,query
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1047,AIZA analog 7,5.85387196432176,support
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1044,AIZA analog 1,6.49485002168009,support
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1051,AIZA analog 13,6.221848749616361,support
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1048,AIZA analog 8,5.06048074738138,support
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1046,AIZA analog 5,5.6382721639824105,support
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1049,AIZA analog 10,3.82390874094432,query
+Target_352,Fusibacterium ulcerans ZTP riboswitch,Target_lig_1050,AIZA analog 12,5.2518119729938,query
+Target_265,miR-21 hairpin,Target_lig_743,Carbazole_analog_21,5.67778070526608,support
+Target_265,miR-21 hairpin,Target_lig_731,Aniline_analog_7,5.67778070526608,support
+Target_265,miR-21 hairpin,Target_lig_744,Carbazole_analog_22,5.5686362358410095,support
+Target_265,miR-21 hairpin,Target_lig_729,Aniline_analog_5,5.318758762624411,support
+Target_265,miR-21 hairpin,Target_lig_739,Carbazole_analog_17,5.08092190762393,support
+Target_265,miR-21 hairpin,Target_lig_746,Carbazole_analog_24,5.0,query
+Target_265,miR-21 hairpin,Target_lig_730,Aniline_analog_6,5.65757731917779,query
+Target_265,miR-21 hairpin,Target_lig_740,Carbazole_analog_18,5.69897000433602,query
+Target_265,miR-21 hairpin,Target_lig_748,Carbazole_analog_26,5.44369749923271,query
+Target_265,miR-21 hairpin,Target_lig_733,Aniline_analog_9,5.53760200210104,query
+Target_265,miR-21 hairpin,Target_lig_749,Carbazole_analog_27,5.3565473235138095,query
+Target_265,miR-21 hairpin,Target_lig_728,Aniline_analog_4,5.85387196432176,query
+Target_265,miR-21 hairpin,Target_lig_725,Aniline_analog_1,5.6382721639824105,query
+Target_265,miR-21 hairpin,Target_lig_732,Aniline_analog_8,5.49485002168009,query
+Target_265,miR-21 hairpin,Target_lig_745,Carbazole_analog_23,5.49485002168009,query
+Target_265,miR-21 hairpin,Target_lig_736,Aniline_analog_12,6.096910013008059,query
+Target_265,miR-21 hairpin,Target_lig_741,Carbazole_analog_19,5.49485002168009,query
+Target_265,miR-21 hairpin,Target_lig_737,Aniline_analog_13,5.92081875395238,query
+Target_265,miR-21 hairpin,Target_lig_726,Aniline_analog_2,6.15490195998574,query
+Target_265,miR-21 hairpin,Target_lig_734,Aniline_analog_10,5.67778070526608,query
+Target_265,miR-21 hairpin,Target_lig_738,Aniline_analog_14,5.29242982390206,query
+Target_265,miR-21 hairpin,Target_lig_750,Regorafenib,6.1366771398795406,query
+Target_265,miR-21 hairpin,Target_lig_742,Carbazole_analog_20,6.0,query
+Target_265,miR-21 hairpin,Target_lig_747,Carbazole_analog_25,5.6382721639824105,query
+Target_265,miR-21 hairpin,Target_lig_727,Aniline_analog_3,5.52287874528034,query
+Target_265,miR-21 hairpin,Target_lig_735,Aniline_analog_11,5.92081875395238,query
+Target_78,B.subtilis lysine riboswitch,Target_lig_509,"DL-TRANS-2,6-DIAMINO-4-HEXENOIC ACID",6.013228265733759,support
+Target_78,B.subtilis lysine riboswitch,Target_lig_31,lysine,6.44369749923271,support
+Target_78,B.subtilis lysine riboswitch,Target_lig_508,L-3-[(2-AMINOETHYL)-SULFONYL]-ALANINE,5.602059991327961,support
+Target_78,B.subtilis lysine riboswitch,Target_lig_57,L-homoarginine,5.15490195998574,support
+Target_78,B.subtilis lysine riboswitch,Target_lig_507,AEC,4.52287874528034,support
+Target_78,B.subtilis lysine riboswitch,Target_lig_506,L-4 L_4_Oxalysine,4.88605664769316,query
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1158,Compd 35,5.16749108729376,support
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1161,Compd 39,5.397940008672039,support
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1159,Compd 37,5.52287874528034,support
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1157,Compd 34,6.08092190762393,support
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1160,Compd 38,5.30102999566398,support
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1162,Compd 41,5.92081875395238,query
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1163,Compd 36,5.29242982390206,query
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_10,sisomicin,4.82390874094432,query
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1156,Compd 33,5.95860731484177,query
+Target_409,HIV protease active site (PAS) mRNA,Target_lig_1155,Compd 32,4.721246399047169,query
+Target_259,NRAS G4 motif,Target_lig_1070,Hit S4,4.5543957967264,support
+Target_259,NRAS G4 motif,Target_lig_1056,NRAS SAR 6,6.130768280269019,support
+Target_259,NRAS G4 motif,Target_lig_1076,Hit S11,4.0,support
+Target_259,NRAS G4 motif,Target_lig_1067,Hit S1,4.96257350205938,support
+Target_259,NRAS G4 motif,Target_lig_1071,Hit S5,4.4089353929735,support
+Target_259,NRAS G4 motif,Target_lig_1057,NRAS SAR 7,6.44369749923271,query
+Target_259,NRAS G4 motif,Target_lig_1060,NRAS SAR 12,6.52287874528034,query
+Target_259,NRAS G4 motif,Target_lig_1066,NRAS SAR 25,6.02227639471115,query
+Target_259,NRAS G4 motif,Target_lig_1062,NRAS SAR 16,6.455931955649719,query
+Target_259,NRAS G4 motif,Target_lig_1074,Hit S8,4.0,query
+Target_259,NRAS G4 motif,Target_lig_1065,NRAS SAR 24,6.30102999566398,query
+Target_259,NRAS G4 motif,Target_lig_1058,NRAS SAR 8,5.52287874528034,query
+Target_259,NRAS G4 motif,Target_lig_1054,NRAS SAR 2,6.585026652029179,query
+Target_259,NRAS G4 motif,Target_lig_1077,Hit S12,4.0,query
+Target_259,NRAS G4 motif,Target_lig_1061,NRAS SAR 14,6.55284196865778,query
+Target_259,NRAS G4 motif,Target_lig_1055,NRAS SAR 3,6.36653154442041,query
+Target_259,NRAS G4 motif,Target_lig_1059,NRAS SAR 10,6.318758762624411,query
+Target_259,NRAS G4 motif,Target_lig_1072,Hit S6,4.03151705144607,query
+Target_259,NRAS G4 motif,Target_lig_1064,NRAS SAR 18,6.602059991327961,query
+Target_259,NRAS G4 motif,Target_lig_1075,Hit S9,4.31785492362617,query
+Target_259,NRAS G4 motif,Target_lig_1053,NRAS SAR 1,5.92081875395238,query
+Target_259,NRAS G4 motif,Target_lig_1073,Hit S7,4.01772876696043,query
+Target_259,NRAS G4 motif,Target_lig_1069,Hit S3,4.84163750790475,query
+Target_259,NRAS RNA G-quadruplex,Target_lig_723,Quindoline CK1-14,6.3565473235138095,query
+Target_259,NRAS G4 motif,Target_lig_1063,NRAS SAR 17,6.251811972993799,query
+Target_259,NRAS G4 motif,Target_lig_1068,Hit S2,4.59516628338006,query
+Target_259,NRAS G4 motif,Target_lig_1052,NRAS compound 1,6.34678748622466,query
+Target_169,r(CGG)12,Target_lig_1266,2AU-2,5.397940008672039,support
+Target_169,r(CGG)12,Target_lig_851,AU-azide,5.52287874528034,support
+Target_169,r(CGG)12,Target_lig_635,2H-5,6.55284196865778,support
+Target_169,r(CGG)12,Target_lig_637,2HE-5NMe,7.30102999566398,support
+Target_169,r(CGG)12,Target_lig_850,Compound_2,5.69897000433602,support
+Target_169,r(CGG)12,Target_lig_634,2H-4,6.67366413907125,query
+Target_227,Pre-miR-210,Target_lig_1024,SMC1,6.721246399047169,support
+Target_227,miR-21,Target_lig_1008,miR-21 binder compound 1,4.69897000433602,support
+Target_227,Pre-miR-21,Target_lig_966,Compound9,6.0,support
+Target_227,Pre-miR-21,Target_lig_965,Compound1,4.74472749489669,support
+Target_227,Pre-miR-210,Target_lig_1278,SMB1,6.79588001734408,support
+Target_227,miR-21,Target_lig_1009,miR-21 binder compound 2,6.008773924307509,query
+Target_227,Pre-miR-210,Target_lig_709,Targaprimir-210,6.179142010560301,query
+Target_227,Pre-miR-21,Target_lig_967,Compound7,6.89279003035213,query
+Target_227,Pre-miR-21,Target_lig_1023,SMB3,6.008773924307509,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_693,B2,5.95860731484177,support
+Target_345,(5'CGG/3'GGC) x1,Target_lig_716,B1,6.619788758288389,support
+Target_345,(5'CGG/3'GGC) x1,Target_lig_1040,B9,5.6382721639824105,support
+Target_345,(5'CGG/3'GGC) x1,Target_lig_957,B5,5.85387196432176,support
+Target_345,(5'CGG/3'GGC) x1,Target_lig_1039,B8,5.85387196432176,support
+Target_345,(5'CGG/3'GGC) x1,Target_lig_1035,B4,6.481486060122111,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_697,B7,6.5686362358410095,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_696,B6,6.4089353929735005,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_1041,B10,5.27572413039921,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_1042,B11,6.44369749923271,query
+Target_345,(5'CGG/3'GGC) x1,Target_lig_246,B3,5.455931955649719,query
+Target_445,TS mRNA Construct_4,Target_lig_147,CRP,6.14630178822383,support
+Target_445,TS mRNA Construct_4,Target_lig_540,Tobramycin,5.63978538670465,support
+Target_445,TS mRNA Construct_4,Target_lig_1236,CRG,6.036684488613889,support
+Target_445,TS mRNA Construct_4,Target_lig_76,gentamicin_mol,5.59448289302362,support
+Target_445,TS mRNA Construct_4,Target_lig_4,Neomycin,6.01010543628123,support
+Target_445,TS mRNA Construct_4,Target_lig_993,CRT,6.05700040663396,query
+Target_445,TS mRNA Construct_4,Target_lig_1238,CRK,5.955852379121279,query
+Target_445,TS mRNA Construct_4,Target_lig_8,KANAMYCIN B,5.61475131759678,query
+Target_445,TS mRNA Construct_4,Target_lig_1116,Paromomycin_mol_mol,5.72978714510376,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_858,SMN-C5,5.09691001300806,support
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_862,SMN2_compound_4,4.44490555142168,support
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_867,SMN2_compound_9,4.0,support
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_860,SMN2_compound_2,4.29242982390206,support
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_869,SMN2_compound_11,4.94309514866353,support
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_865,SMN2_compound_7,4.51004152057517,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_863,SMN2_compound_5,4.514278573518419,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_866,SMN2_compound_8,4.0,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_722,SMN-C2,5.267606240177031,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_859,SMN2_compound_1,4.73282827159699,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_868,SMN2_compound_10,4.83863199776503,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_864,SMN2_compound_6,4.484126156288321,query
+Target_284,SMN2 pre-mRNA GA-rich sequence,Target_lig_861,SMN2_compound_3,4.0,query
+Target_69,ADENINE RIBOSWITCH,Target_lig_166,2-aminopurine,5.7891466346851095,support
+Target_69,ADENINE RIBOSWITCH,Target_lig_168,"2,6- diaminopurine",7.69897000433602,support
+Target_69,ADENINE RIBOSWITCH,Target_lig_167,"2,4,6-triaminopyrimidine",4.69897000433602,support
+Target_69,ADENINE RIBOSWITCH,Target_lig_1121,"2,4,5,6-tetraaminopyrimidine",4.69897000433602,support
+Target_69,ADENINE RIBOSWITCH,Target_lig_1123,"2,4,6-triamino-1,3,5-triazine",4.69897000433602,support
+Target_69,ADENINE RIBOSWITCH,Target_lig_169,"2,4-diaminopurine",8.39794000867204,query
+Target_69,ADENINE RIBOSWITCH,Target_lig_1122,"2,4-diaminopyrimidine",3.0,query
+Target_69,ADENINE RIBOSWITCH,Target_lig_165,Adenine,6.397940008672039,query
+Target_97,decoding region 16SrRNA,Target_lig_8,KANAMYCIN B,5.669586226650809,support
+Target_97,decoding region 16SrRNA,Target_lig_147,CRP,6.78251605578609,support
+Target_97,decoding region 16SrRNA,Target_lig_1116,Paromomycin_mol_mol,5.732828271596991,support
+Target_97,decoding region 16SrRNA,Target_lig_540,Tobramycin,5.77211329538633,support
+Target_97,decoding region 16SrRNA,Target_lig_76,gentamicin_mol_c,5.7351821769904605,support
+Target_97,decoding region 16SrRNA,Target_lig_1246,Neomycin_B,6.87942606879415,query
+Target_99,Bacterial ribosome,Target_lig_307,Linezolid,4.39794000867204,support
+Target_99,U2609_Ecoli_ribosome,Target_lig_320,Tylosin,7.12027350336042,support
+Target_99,PTC,Target_lig_232,Clarithromycin,8.20760831050175,support
+Target_99,Ribosome (PTC),Target_lig_223,Azithromycin,8.42021640338319,support
+Target_99,Bacterial 70S ribosome,Target_lig_306,Sparsomycin,5.397940008672039,support
+Target_99,Ribosome (PTC),Target_lig_222,Anisomycin,7.0,query
+Target_99,PTC,Target_lig_233,Eryrthromycin,6.00436480540245,query
+Target_99,PTC,Target_lig_235,Quinupristin,6.49485002168009,query
+Target_99,PTC,Target_lig_234,Pristinamycin IIA,6.85387196432176,query
+Target_99,U2609_Ecoli_ribosome,Target_lig_174,Cethromycin,8.88605664769316,query
+Target_99,Bacterial 70S ribosome,Target_lig_78,Kasugamycin,4.82390874094432,query
+Target_99,PTC,Target_lig_236,Tiamulin,6.82681373158773,query
+Target_99,PTC,Target_lig_237,Valnemulin,11.301029995664,query
+Target_32,TCT8-4 RNA Aptamer,Target_lig_156,xanthine,5.07058107428571,support
+Target_32,TCT8-4 RNA Aptamer,Target_lig_160,7-methylxanthine,3.3010299956639804,support
+Target_32,TCT8-4 RNA Aptamer,Target_lig_155,caffeine,2.4559319556497203,support
+Target_32,TCT8-4 RNA Aptamer,Target_lig_161,CP-theophylline,6.031517051446071,support
+Target_32,TCT8-4 RNA Aptamer,Target_lig_157,"1,3-dimethyluric acid",3.0,support
+Target_32,TCT8-4 RNA Aptamer,Target_lig_159,3-methylxanthine,5.69897000433602,query
+Target_32,TCT8-4 RNA Aptamer,Target_lig_154,Theophylline,6.49485002168009,query
+Target_32,TCT8-4 RNA Aptamer,Target_lig_158,"3,7-dimethylxanthine",3.3010299956639804,query
+Target_32,TCT8-4 RNA Aptamer,Target_lig_162,Hypoxanthine,4.309803919971491,query
+Target_64,Bcr-Abl m-RNA,Target_lig_63,Streptomycin,4.69897000433602,support
+Target_64,Bcr-Abl m-RNA,Target_lig_540,Tobramycin,5.44369749923271,support
+Target_64,Bcr-Abl m-RNA,Target_lig_1116,Paromomycin_mol_mol,5.769551078621731,support
+Target_64,Bcr-Abl m-RNA,Target_lig_4,Neomycin,5.82390874094432,support
+Target_64,Bcr-Abl m-RNA,Target_lig_3,Hygromycin_B,4.0,support
+Target_64,Bcr-Abl m-RNA,Target_lig_140,Geneticin,4.69897000433602,query
+Target_64,Bcr-Abl m-RNA,Target_lig_75,Spectinomycin,4.0,query
+Target_64,Bcr-Abl m-RNA,Target_lig_8,KANAMYCIN B,5.602059991327961,query
+Target_64,Bcr-Abl m-RNA,Target_lig_9,ribostamycin,4.09691001300806,query
+Target_64,Bcr-Abl m-RNA,Target_lig_220,Butirosin,4.82390874094432,query
+Target_64,Bcr-Abl m-RNA,Target_lig_175,Amikacin,5.0,query
+Target_64,Bcr-Abl m-RNA,Target_lig_80,Neamine,4.76955107862173,query
+Target_64,Bcr-Abl m-RNA,Target_lig_7,Kanamycin A,5.0,query
+Target_64,Bcr-Abl m-RNA,Target_lig_76,gentamicin_mol,5.52287874528034,query
+Target_64,Bcr-Abl m-RNA,Target_lig_79,apramycin,4.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_384,Quinolinyl_DOS_paromomycin_der_1,6.0,support
+Target_3,16s_rRNA A SITE,Target_lig_444,benzimidazole_analog_rRNA_28,3.93181413825384,support
+Target_3,Bacterial ribosomal A-site,Target_lig_280,Perazidoparomomycin derivative 6,5.2006594505464205,support
+Target_3,16s_rRNA A SITE,Target_lig_438,benzimidazole_analog_rRNA_22,3.27164621797877,support
+Target_3,16s_rRNA A SITE,Target_lig_446,benzimidazole_analog_rRNA_3,3.0,support
+Target_3,Bacterial rRNA A-site,Target_lig_1014,ATMND-C3-NH2,6.0,query
+Target_3,Bacterial ribosomal A-site,Target_lig_257,Aminoglycoside derivative 7,5.03621217265444,query
+Target_3,Bacterial ribosomal A-site,Target_lig_270,Aminoglycoside derivative 21,5.602059991327961,query
+Target_3,Bacterial ribosomal A-site,Target_lig_294,Perazidoparomomycin derivative 21,1.69464863055338,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_134,DIONE_DERIVATIVE,4.30102999566398,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_98,methylpyridine_der_7,4.16749108729376,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_89,"N,4-dimethylquinolin-2-amine",4.22184874961636,query
+Target_3,16s_rRNA A SITE,Target_lig_386,Quinolinyl_DOS_paromomycin_der_3,5.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_433,benzimidazole_analog_rRNA_16,3.29413628771608,query
+Target_3,16s_rRNA A SITE,Target_lig_451,benzimidazole_analog_rRNA_35,4.22184874961636,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_86,"6,7-dimethyl-1H-1,3-benzodiazol-2-amine",3.79588001734407,query
+Target_3,Bacterial ribosomal A-site,Target_lig_304,Ethyl paromomycin derivative 2,5.387216143280259,query
+Target_3,16s_rRNA A SITE,Target_lig_1114,Azepane aminoglycoside mimic 2,4.92081875395238,query
+Target_3,Bacterial ribosomal A-site,Target_lig_251,Phenyl ether paromomycin derivative 1,5.420216403383191,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_91,"N,N-dimethylquinolin-2-amine",3.00436480540245,query
+Target_3,16s_rRNA A SITE,Target_lig_376,Paromomycin_mol derivative 1 16S A-site RNA,6.6382721639824105,query
+Target_3,16s_rRNA A SITE,Target_lig_429,benzimidazole_analog_rRNA_12,3.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_80,Neamine,6.30102999566398,query
+Target_3,Bacterial ribosomal A-site,Target_lig_272,Aminoglycoside derivative 24,6.15490195998574,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_107,2-nitro-5-(piperazin-1-yl)-N-(2-(o-tolyloxy)ethyl)aniline,3.6903698325741,query
+Target_3,Bacterial ribosomal A-site,Target_lig_284,Perazidoparomomycin derivative 11,5.65757731917779,query
+Target_3,16s_rRNA A SITE,Target_lig_371,Neamine mimic_5,4.958607314841769,query
+Target_3,16s_rRNA A SITE,Target_lig_418,Nitro substituted benzimidazole 16S A-site RNA,3.5114492834995605,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_122,N-(4-bromo-3-methylphenyl)-3-(4-ethylpiperazin-1-yl)propanamide,3.3777859770337004,query
+Target_3,Bacterial ribosomal A-site,Target_lig_252,Aminoglycoside derivative 1,6.221848749616361,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_110,3-(azepan-1-ylmethyl)-2-methylquinolin-4-ol,3.39685562737982,query
+Target_3,Bacterial ribosomal A-site,Target_lig_292,Perazidoparomomycin derivative 19,1.88941028970075,query
+Target_3,16s_rRNA A SITE,Target_lig_450,benzimidazole_analog_rRNA_34,3.2403321553103703,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_76,gentamicin_mol_c1a,5.769551078621731,query
+Target_3,16s_rRNA A SITE,Target_lig_1209,Neamine_derivative_29,3.3555614105321605,query
+Target_3,Bacterial ribosomal A-site,Target_lig_283,Perazidoparomomycin derivative 10,6.30102999566398,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_74,tetracyclin,5.455931955649719,query
+Target_3,Bacterial ribosomal A-site,Target_lig_291,Perazidoparomomycin derivative 18,2.20760831050175,query
+Target_3,A-site for Amikacin,Target_lig_175,Amikacin,7.259637310505759,query
+Target_3,Bacterial ribosomal A-site,Target_lig_288,Perazidoparomomycin derivative 15,2.85387196432176,query
+Target_3,Bacterial ribosomal A-site,Target_lig_274,Aminoglycoside derivative 33,6.15490195998574,query
+Target_3,Bacterial ribosomal A-site,Target_lig_255,Aminoglycoside derivative 4,6.15490195998574,query
+Target_3,Bacterial ribosomal A-site,Target_lig_1247,Lividomycin A,7.55284196865778,query
+Target_3,16s_rRNA A SITE,Target_lig_431,benzimidazole_analog_rRNA_14,3.35753547975788,query
+Target_3,16s_rRNA A SITE,Target_lig_440,benzimidazole_analog_rRNA_24,3.0,query
+Target_3,16s_rRNA A SITE,Target_lig_1210,Neamine_derivative_30,3.3555614105321605,query
+Target_3,16s_rRNA A SITE,Target_lig_454,benzimidazole_analog_rRNA_38,3.62160209905186,query
+Target_3,16s_rRNA A SITE,Target_lig_434,benzimidazole_analog_rRNA_17,3.55129368009492,query
+Target_3,16s_rRNA A SITE,Target_lig_437,benzimidazole_analog_rRNA_21,3.9586073148417698,query
+Target_3,16s_rRNA A SITE,Target_lig_396,Azepane aminoglycoside mimic 3,4.09691001300806,query
+Target_3,16s_rRNA A SITE,Target_lig_435,benzimidazole_analog_rRNA_18,3.42021640338319,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_125,7-hydroxy-3-(2-methoxyphenyl)-8-(piperidin-1-ylmethyl)-4H-chromen-4-one,3.4034029043735403,query
+Target_3,Bacterial ribosomal A-site,Target_lig_287,Perazidoparomomycin derivative 14,5.09691001300806,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_108,3-(1H-benzo[d]imidazol-2-yl)-6-ethyl-7-hydroxy-8-(morpholinomethyl)-4H-chromen-4-one,3.60032627851896,query
+Target_3,A-site,Target_lig_170,quinolinediamine_trimethyl_der,4.45593195564972,query
+Target_3,Bacterial ribosomal A-site,Target_lig_303,Ether paromomycin derivative 5,5.03621217265444,query
+Target_3,16s_rRNA A SITE,Target_lig_362,Neamine derivative_3,5.4089353929735005,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_114,"4,6-bis(piperidin-1-ylmethyl)-2-p-tolylpyridin-3-ol",3.84466396253494,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_84,4-methylquinolin-2-amine,4.04575749056068,query
+Target_3,16s_rRNA A SITE,Target_lig_420,benzimidazole_analog_rRNA_1,3.3010299956639804,query
+Target_3,Bacterial ribosomal A-site,Target_lig_279,Perazidoparomomycin derivative 5,6.397940008672039,query
+Target_3,16s_rRNA A SITE,Target_lig_368,Neamine mimic_2,4.43179827593301,query
+Target_3,16s_rRNA A SITE,Target_lig_354,Bifunctional_aminoglycoside_derivative_2,7.397940008672039,query
+Target_3,16s_rRNA A SITE,Target_lig_363,Neamine derivative_4,5.79588001734408,query
+Target_3,16s_rRNA A SITE,Target_lig_1202,Neamine_derivative_15,3.35753547975788,query
+Target_3,Bacterial rRNA A-site,Target_lig_1277,MPED,4.92081875395238,query
+Target_3,16s_rRNA A SITE,Target_lig_1206,Neamine_derivative_26,3.25649023527157,query
+Target_3,16s_rRNA A SITE,Target_lig_1115,benzimidazole_analog_rRNA_19,3.7594507517174,query
+Target_3,Bacterial ribosomal A-site,Target_lig_261,Aminoglycoside derivative 12,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_1211,Neamine_derivative_33,4.0,query
+Target_3,16s_rRNA A SITE,Target_lig_425,benzimidazole_analog_rRNA_8,3.9100948885606,query
+Target_3,Bacterial ribosomal A-site,Target_lig_298,Perazidoparomomycin derivative 27,5.44369749923271,query
+Target_3,16s_rRNA A SITE,Target_lig_389,Acyclic DOS mimic 3_benzyl substituent,3.0,query
+Target_3,Bacterial ribosomal A-site,Target_lig_265,Aminoglycoside derivative 16,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_439,benzimidazole_analog_rRNA_23,3.0390538042661697,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_131,N1-isopropyl-N2-(2-(4-(4-methylbenzoyl)piperazin-1-yl)ethyl)oxalamide,3.5114492834995605,query
+Target_3,16s_rRNA A SITE,Target_lig_424,benzimidazole_analog_rRNA_7,3.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_81,"1H-1,3-benzodiazol-2-amine",3.6382721639824105,query
+Target_3,16s_rRNA A SITE,Target_lig_422,benzimidazole_analog_rRNA_5,3.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_103,"1,3-bis(piperidin-1-ylmethyl)imidazolidine-2-thione",3.96257350205938,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_130,N-(isochroman-1-ylmethyl)-3-(piperidin-1-yl)propan-1-amine,4.74472749489669,query
+Target_3,Bacterial ribosomal A-site,Target_lig_9,ribostamycin,5.769551078621731,query
+Target_3,A-site,Target_lig_171,3-quinolinecarboxamide,4.76955107862173,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_88,dimethylamino_quinolinyl_pyridinyl_acetamide,5.045757490560679,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_121,N-(2-morpholinoethyl)-1-(naphthalen-1-ylmethyl)piperidine-4-carboxamide,3.63264407897398,query
+Target_3,16s_rRNA A SITE,Target_lig_364,Neamine derivative_5,4.958607314841769,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_97,methylpyridine_der_6,3.97881070093006,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_119,"8-methyl-3-(2-(pyrrolidin-1-yl)ethyl)-3H-pyrimido[5,4-b]indol-4(5H)-one",3.4672456210075,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_78,Kasugamycin,4.82390874094432,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_93,methylpyridine_der_2,5.52287874528034,query
+Target_3,16s_rRNA A SITE,Target_lig_443,benzimidazole_analog_rRNA_27,3.6252516539899,query
+Target_3,16s_rRNA A SITE,Target_lig_428,benzimidazole_analog_rRNA_11,3.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_135,"4-hydroxy-2-oxo-N-(3-(piperidin-1-yl)propyl)-1,2,3,4,5,6,7,8-octahydroquinoline-3-carboxamide",4.76955107862173,query
+Target_3,16s_rRNA A SITE,Target_lig_356,Bifunctional_aminoglycoside_derivative_4,4.67778070526608,query
+Target_3,16s_rRNA A SITE,Target_lig_445,benzimidazole_analog_rRNA_29,3.61798295742513,query
+Target_3,16s_rRNA A SITE,Target_lig_382,Heterocyclic paromomycin derivative 4,3.42250820016277,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_117,"7-(2-(azocan-1-yl)ethyl)-3-methyl-1H-purine-2,6(3H,7H)-dione",3.54821356447571,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_83,"4,6-dimethyl-1H-1,3-benzodiazol-2-amine",3.58502665202918,query
+Target_3,16s_rRNA A SITE,Target_lig_357,Bifunctional_aminoglycoside_derivative_5,4.2839966563652006,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_7,kanamycin,6.903089986991941,query
+Target_3,Bacterial ribosomal A-site,Target_lig_300,Acetyl parmomycin derivative,5.82390874094432,query
+Target_3,Bacterial ribosomal A-site,Target_lig_254,Aminoglycoside derivative 3,6.397940008672039,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_95,methylpyridine_der_4,4.657577319177791,query
+Target_3,16s_rRNA A SITE,Target_lig_377,Paromomycin_mol derivative 2 16S A-site RNA,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_355,Bifunctional_aminoglycoside_derivative_3,4.958607314841769,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_124,benzodiazolyl_methyl_sulfanylmethanimidamide,3.75696195131371,query
+Target_3,16s_rRNA A SITE,Target_lig_373,Neamine mimic_7,3.55129368009492,query
+Target_3,Bacterial ribosomal A-site,Target_lig_275,Perazidoparomomycin derivative 1,6.221848749616361,query
+Target_3,Bacterial ribosomal A-site,Target_lig_540,Tobramycin,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_375,Neamine mimic_9,5.69897000433602,query
+Target_3,Bacterial ribosomal A-site,Target_lig_278,Perazidoparomomycin derivative 4,8.0,query
+Target_3,16s_rRNA A SITE,Target_lig_378,Paromomycin_mol derivative 3 16S A-site RNA,6.88605664769316,query
+Target_3,16s_rRNA A SITE,Target_lig_457,benzimidazole_analog_rRNA_41,3.0,query
+Target_3,16s_rRNA A SITE,Target_lig_442,benzimidazole_analog_rRNA_26,3.7986028756795496,query
+Target_3,Bacterial ribosomal A-site,Target_lig_276,Perazidoparomomycin derivative 2,5.79588001734408,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_101,N-methylquinolin-2-amine,3.3098039199714906,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_136,"pyran-3,4-diol_derivative",4.910094888560599,query
+Target_3,Bacterial ribosomal A-site,Target_lig_295,Perazidoparomomycin derivative 22,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_455,benzimidazole_analog_rRNA_39,3.52143350440616,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_106,2-(hydroxymethyl)-5-(5-phenyl-4-(quinolin-3-yl)-1H-imidazol-2-yl)phenol,3.95467702121334,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_128,"6-chloro-3-((4-methyl-1,4-diazepan-1-yl)methyl)-4H-chromen-4-one",3.80687540164554,query
+Target_3,16s_rRNA A SITE,Target_lig_448,benzimidazole_analog_rRNA_32,3.39254497678533,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_120,biphenyl_derivative,4.27572413039921,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_115,"4-hydroxy-2-oxo-N-(3-(piperidin-1-yl)propyl)-1,2-dihydroquinoline-3-carboxamide",3.61618463401957,query
+Target_3,Bacterial ribosomal A-site,Target_lig_267,Aminoglycoside derivative 18,7.0,query
+Target_3,Bacterial rRNA A-site,Target_lig_1012,ATMND-C2-NH2,6.3565473235138095,query
+Target_3,16s_rRNA A SITE,Target_lig_360,Neamine derivative_1,2.92081875395238,query
+Target_3,A-site bindings,Target_lig_176,Acetylpromazine,3.44369749923271,query
+Target_3,Bacterial ribosomal A-site,Target_lig_264,Aminoglycoside derivative 15,7.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_112,"4-(4,5-bis(azepan-1-ylmethyl)-1H-1,2,3-triazol-1-yl)-1,2,5-oxadiazol-3-amine",3.536107011014089,query
+Target_3,16s_rRNA A SITE,Target_lig_380,Heterocyclic paromomycin derivative 2,3.56066730616974,query
+Target_3,16s_rRNA A SITE,Target_lig_772,Apramycin,5.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_426,benzimidazole_analog_rRNA_9,3.97881070093006,query
+Target_3,Bacterial ribosomal A-site,Target_lig_258,Aminoglycoside derivative 8,5.88605664769316,query
+Target_3,Bacterial ribosomal A-site,Target_lig_266,Aminoglycoside derivative 17,6.221848749616361,query
+Target_3,Bacterial ribosomal A-site,Target_lig_271,Aminoglycoside derivative 22,6.0,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_123,"N1-(3,7-dimethoxynaphthalen-1-yl)pentane-1,4-diamine",3.68613277963085,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_111,"3-methyl-7-(2-(piperidin-1-yl)ethyl)-1H-purine-2,6(3H,7H)-dione",3.67366413907125,query
+Target_3,16s_rRNA A SITE,Target_lig_423,benzimidazole_analog_rRNA_6,3.0,query
+Target_3,16s_rRNA A SITE,Target_lig_361,Neamine derivative_2,5.229147988357861,query
+Target_3,Bacterial ribosomal A-site,Target_lig_263,Aminoglycoside derivative 14,6.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_374,Neamine mimic_8,4.36653154442041,query
+Target_3,16s_rRNA A SITE,Target_lig_1201,Neamine_derivative_14,3.1758741660834504,query
+Target_3,16s_rRNA A SITE,Target_lig_383,Quinolinyl_DOS_der,4.16749108729376,query
+Target_3,16s_rRNA A SITE,Target_lig_449,benzimidazole_analog_rRNA_33,3.3625102704874905,query
+Target_3,16s_rRNA A SITE,Target_lig_385,Quinolinyl_DOS_paromomycin_der_2,5.82390874094432,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_132,1-(4-chlorobenzyl)-N-(2-morpholinoethyl)piperidine-4-carboxamide,3.60205999132796,query
+Target_3,Bacterial ribosomal A-site,Target_lig_260,Aminoglycoside derivative 10,6.52287874528034,query
+Target_3,Bacterial ribosomal A-site,Target_lig_253,Aminoglycoside derivative 2,6.045757490560679,query
+Target_3,Bacterial ribosomal A-site,Target_lig_273,Aminoglycoside derivative 25,6.045757490560679,query
+Target_3,RNA A,Target_lig_563,MBNL CCUG ligand 3,3.52287874528034,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_109,"3-(3-(4-methylpiperazin-1-yl)propyl)-3H-pyrimido[5,4-b]indol-4(5H)-one",3.37059040089728,query
+Target_3,Bacterial ribosomal A-site,Target_lig_289,Perazidoparomomycin derivative 16,2.63827216398241,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_129,dihydroquinoline-3-carboxamide_derivative,3.65364702554936,query
+Target_3,16s_rRNA A SITE,Target_lig_1205,Neamine_derivative_20,2.9669785553170898,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_127,5E1bromophenyl52piperazin1,3.8632794328435898,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_94,methylpyridine_der_3,4.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_1251,Neomycin B,5.82390874094432,query
+Target_3,16s_rRNA A SITE,Target_lig_372,Neamine mimic_6,4.4089353929735,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_82,"5,6-dimethyl-1H-1,3-benzodiazole",3.09151498112135,query
+Target_3,16s_rRNA A SITE,Target_lig_388,Acyclic DOS mimic 2_naphthyl substituent,5.55284196865778,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_126,tetraene_mol,4.45593195564972,query
+Target_3,Bacterial ribosomal A-site,Target_lig_302,Ether paromomycin derivative 4,4.721246399047169,query
+Target_3,Bacterial ribosomal A-site,Target_lig_290,Perazidoparomomycin derivative 17,2.5376020021010404,query
+Target_3,16s_rRNA A SITE,Target_lig_419,Halogen substituted benzimidazole,3.7594507517174,query
+Target_3,16s_rRNA A SITE,Target_lig_379,Heterocyclic paromomycin derivative 1,4.0,query
+Target_3,16s_rRNA A SITE,Target_lig_359,Bifunctional_aminoglycoside_derivative_7,4.49485002168009,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_100,"2-N,2-N-dimethylquinoline-2,4-diamine",4.22184874961636,query
+Target_3,16s_rRNA A SITE,Target_lig_1207,Neamine_derivative_27,3.25649023527157,query
+Target_3,16s_rRNA A SITE,Target_lig_381,Heterocyclic paromomycin derivative 3,3.4497716469449102,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_79,apramycin,7.096910013008059,query
+Target_3,16s_rRNA A SITE,Target_lig_461,benzimidazole_analog_rRNA_45,3.0,query
+Target_3,Bacterial ribosomal A-site,Target_lig_285,Perazidoparomomycin derivative 12,5.85387196432176,query
+Target_3,Bacterial ribosomal A-site,Target_lig_281,Perazidoparomomycin derivative 8,5.92081875395238,query
+Target_3,16s_rRNA A SITE,Target_lig_456,benzimidazole_analog_rRNA_40,3.2269453066357405,query
+Target_3,16s_rRNA A SITE,Target_lig_452,benzimidazole_analog_rRNA_36,4.1739251972991696,query
+Target_3,Bacterial ribosomal A-site,Target_lig_256,Aminoglycoside derivative 6,6.52287874528034,query
+Target_3,16s_rRNA A SITE,Target_lig_453,benzimidazole_analog_rRNA_37,3.55595520408192,query
+Target_3,Bacterial ribosomal A-site,Target_lig_268,Aminoglycoside derivative 19,7.69897000433602,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_118,"8-bromo-3-(2-(piperazin-1-yl)ethyl)-3H-pyrimido[5,4-b]indol-4(5H)-one",3.57839607313017,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_92,methylpyridine_der_1,3.22184874961636,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_1111,"7-benzyl-3-methyl-8-(piperazin-1-yl)-1H-purine-2,6(3H,7H)-dione",3.60906489289662,query
+Target_3,Bacterial ribosomal A-site,Target_lig_301,Ether paromomycin derivative 3,5.5686362358410095,query
+Target_3,16s_rRNA A SITE,Target_lig_5,Paromomycin,6.95860731484177,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_75,Spectinomycin,6.585026652029179,query
+Target_3,Bacterial ribosomal A-site,Target_lig_305,Deoxy fluoro paromomycin,5.95860731484177,query
+Target_3,A-site for Kanamycin B,Target_lig_8,KANAMYCIN B,7.096910013008059,query
+Target_3,16s_rRNA A SITE,Target_lig_441,benzimidazole_analog_rRNA_25,3.6695862266508095,query
+Target_3,16s_rRNA A SITE,Target_lig_358,Bifunctional_aminoglycoside_derivative_6,4.4089353929735,query
+Target_3,16s_rRNA A SITE,Target_lig_1208,Neamine_derivative_28,3.25649023527157,query
+Target_3,Bacterial rRNA A-site,Target_lig_1016,AMND-C2-NH2,4.58502665202918,query
+Target_3,16s_rRNA A SITE,Target_lig_462,benzimidazole_analog_rRNA_46,3.0,query
+Target_3,Bacterial ribosomal A-site,Target_lig_299,Benzoyl paromomycin derivative,5.4089353929735005,query
+Target_3,16s_rRNA A SITE,Target_lig_353,Bifunctional_aminoglycoside_derivative_1,6.096910013008059,query
+Target_3,Bacterial rRNA A-site,Target_lig_1015,ATMND-C4-NH2,5.79588001734408,query
+Target_3,16s_rRNA A SITE,Target_lig_387,Acyclic DOS mimic 1_biphenyl substituent,5.6382721639824105,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_96,methylpyridine_der_5,2.0,query
+Target_3,16s_rRNA A SITE,Target_lig_421,benzimidazole_analog_rRNA_4,3.0,query
+Target_3,Bacterial ribosomal A-site,Target_lig_269,Aminoglycoside derivative 20,5.30102999566398,query
+Target_3,16s_rRNA A SITE,Target_lig_365,Neamine derivative_6,4.619788758288389,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_133,"1-(2,4-dimethoxybenzyl)-4-methyl-1,4-diazepane",4.5086383061657305,query
+Target_3,Bacterial ribosomal A-site,Target_lig_293,Perazidoparomomycin derivative 20,1.78781239559604,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_116,"6-methyl-3-((4-methyl-1,4-diazepan-1-yl)methyl)-4H-chromen-4-one",3.73518217699046,query
+Target_3,16s_rRNA A SITE,Target_lig_432,benzimidazole_analog_rRNA_15,3.44249279809434,query
+Target_3,16s_rRNA A SITE,Target_lig_460,benzimidazole_analog_rRNA_44,3.1726307269461698,query
+Target_3,16s_rRNA A SITE,Target_lig_367,Neamine mimic_1,4.309803919971491,query
+Target_3,16s_rRNA A SITE,Target_lig_447,benzimidazole_analog_rRNA_31,3.7033348097384704,query
+Target_3,Bacterial ribosomal A-site,Target_lig_286,Perazidoparomomycin derivative 13,5.318758762624411,query
+Target_3,Bacterial ribosomal A-site,Target_lig_282,Perazidoparomomycin derivative 9,6.221848749616361,query
+Target_3,16s_rRNA A SITE,Target_lig_436,benzimidazole_analog_rRNA_20,3.7447274948966895,query
+Target_3,16s_rRNA A SITE,Target_lig_1204,Neamine_derivative_19,3.31158017799729,query
+Target_3,Bacterial ribosomal A-site,Target_lig_297,Perazidoparomomycin derivative 26,5.2839966563652006,query
+Target_3,16s_rRNA A SITE,Target_lig_369,Neamine mimic_3,4.39794000867204,query
+Target_3,Bacterial ribosomal A-site,Target_lig_262,Aminoglycoside derivative 13,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_366,Neamine derivative_7,4.619788758288389,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_87,dimethylamino_methylquinolinyl_pyridinyl_acetamide,4.74472749489669,query
+Target_3,Bacterial rRNA A-site,Target_lig_1017,ADMND-C2-NH2,5.6382721639824105,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_105,"2-((2,2,6,6-tetramethylpiperidin-4-ylamino)methyl)phenol",3.68613277963085,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_104,"1,4-bis((1H-indol-3-yl)methyl)piperazine",3.66554624884907,query
+Target_3,Bacterial ribosomal A-site,Target_lig_259,Aminoglycoside derivative 9,7.0,query
+Target_3,16s_rRNA A SITE,Target_lig_417,Benzimidazole 16S A-site RNA,3.3010299956639804,query
+Target_3,Bacterial ribosomal A-site,Target_lig_277,Perazidoparomomycin derivative 3,5.44369749923271,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_90,"N,N,4-trimethylquinolin-2-amine",3.7695510786217294,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_85,"5,6-dimethyl-1H-1,3-benzodiazol-2-amine",3.6575773191777903,query
+Target_3,A-site 16S rRNA_E_coli (1),Target_lig_113,4-(4-chlorophenyl)-N-(2-(pyrrolidin-1-yl)ethyl)phthalazin-1-amine,3.83564714421556,query
+Target_3,16s_rRNA A SITE,Target_lig_1203,Neamine_derivative_18,3.16621562534352,query
+Target_3,Bacterial ribosomal A-site,Target_lig_296,Perazidoparomomycin derivative 23,3.0,query
+Target_3,16s_rRNA A SITE,Target_lig_398,Diamino_piperidinyl_triazine_2,8.69897000433602,query
+Target_3,16s_rRNA A SITE,Target_lig_370,Neamine mimic_4,4.58502665202918,query
+Target_3,16s_rRNA A SITE,Target_lig_430,benzimidazole_analog_rRNA_13,3.23062267392386,query
+Target_267,Pre-miR-373,Target_lig_761,Neomycin-S,4.950781977329821,support
+Target_267,Pre-miR-373,Target_lig_764,Neomycin-3c,4.47237009912866,support
+Target_267,Pre-miR-373,Target_lig_770,Neomycin-4e,4.42481215507234,support
+Target_267,Pre-miR-373,Target_lig_774,2-DOS-6c,2.50307035192679,support
+Target_267,Pre-miR-373,Target_lig_772,Apramycin-6a,3.99567862621736,support
+Target_267,Pre-miR-373,Target_lig_771,Neomycin-4f,4.47366072261016,query
+Target_267,Pre-miR-373,Target_lig_766,Neomycin-4a,4.63638802010786,query
+Target_267,Pre-miR-373,Target_lig_762,Neomycin-3a,4.36653154442041,query
+Target_267,Pre-miR-373,Target_lig_773,Neamine-6b,3.97469413473523,query
+Target_267,Pre-miR-373,Target_lig_767,Neomycin-4b,4.37468754903833,query
+Target_267,Pre-miR-373,Target_lig_763,Neomycin-3b,4.45967052520913,query
+Target_267,Pre-miR-373,Target_lig_768,Neomycin-4c,4.47625353318844,query
+Target_267,Pre-miR-373,Target_lig_769,Neomycin-4d,4.46344155742847,query
+Target_267,Pre-miR-373,Target_lig_765,Neomycin-3d,4.32330639037513,query
+Target_127,SLI of Rep A,Target_lig_76,gentamicin_mol,7.096910013008059,support
+Target_127,SLI of Rep A,Target_lig_1116,Paromomycin_mol_mol,7.397940008672039,support
+Target_127,SLI of Rep A,Target_lig_4,Neomycin,7.096910013008059,support
+Target_127,SLI of Rep A,Target_lig_75,Spectinomycin,5.397940008672039,support
+Target_127,SLI of Rep A,Target_lig_540,Tobramycin,7.397940008672039,support
+Target_127,SLI of Rep A,Target_lig_8,KANAMYCIN B,6.95860731484177,query
+Target_127,SLI of Rep A,Target_lig_3,Hygromycin_B,5.397940008672039,query
+Target_127,SLI of Rep A,Target_lig_220,Butirosin,6.69897000433602,query
+Target_127,SLI of Rep A,Target_lig_7,Kanamycin A,6.769551078621731,query
+Target_127,SLI of Rep A,Target_lig_175,Amikacin,7.096910013008059,query
+Target_127,SLI of Rep A,Target_lig_10,sisomicin,7.52287874528034,query
+Target_188,HIV-1 FSS,Target_lig_568,disulfide_der_6,5.847711655616941,support
+Target_188,HIV-1 FSS DNA,Target_lig_654,Compound 4E,7.46852108295774,support
+Target_188,HIV-1 FSS DNA,Target_lig_652,DCC 4 (2012),7.14874165128092,support
+Target_188,HIV-1 FSS DNA,Target_lig_655,DCC 5 (2012),7.01772876696043,support
+Target_188,HIV-1 FSS,Target_lig_566,disulfide_der_2,6.36653154442041,support
+Target_188,HIV-1 FSS,Target_lig_564,disulfide_der_0,6.455931955649719,query
+Target_188,HIV-1 FSS,Target_lig_567,disulfide_der_3,6.18708664335714,query
+Target_188,HIV-1 FSS,Target_lig_569,disulfide_der_7,6.6382721639824105,query
+Target_188,HIV-1 FSS,Target_lig_565,disulfide_der_1,6.455931955649719,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_3,Hygromycin_B,4.0,support
+Target_65,PAX3-FKHR m-RNA,Target_lig_4,Neomycin,5.82390874094432,support
+Target_65,PAX3-FKHR m-RNA,Target_lig_540,Tobramycin,5.744727494896691,support
+Target_65,PAX3-FKHR m-RNA,Target_lig_76,gentamicin_mol,5.22184874961636,support
+Target_65,PAX3-FKHR m-RNA,Target_lig_175,Amikacin,4.82390874094432,support
+Target_65,PAX3-FKHR m-RNA,Target_lig_79,apramycin,4.69897000433602,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_75,Spectinomycin,4.0,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_7,Kanamycin A,4.69897000433602,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_8,KANAMYCIN B,5.30102999566398,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_220,Butirosin,4.60205999132796,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_9,ribostamycin,4.04575749056068,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_140,Geneticin,4.52287874528034,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_63,Streptomycin,4.60205999132796,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_80,Neamine,4.69897000433602,query
+Target_65,PAX3-FKHR m-RNA,Target_lig_1116,Paromomycin_mol_mol,5.744727494896691,query
+Target_167,r(CUG)12,Target_lig_628,2-AU-2,5.397940008672039,support
+Target_167,r(CUG)12,Target_lig_644,2H-K4NMeS,7.87942606879415,support
+Target_167,r(CUG)12,Target_lig_686,Naphthyridine 2,6.903089986991941,support
+Target_167,r(CUG)12-MBNL1 complex,Target_lig_649,Bisamidinium 2,5.09691001300806,support
+Target_167,r(CUG)12,Target_lig_1266,2AU-2,5.397940008672039,support
+Target_167,r(CUG)12,Target_lig_651,Bisamidinium 9,5.22184874961636,query
+Target_167,r(CUG)12,Target_lig_850,Compound_2,5.397940008672039,query
+Target_167,r(CUG)12,Target_lig_851,AU-azide,5.30102999566398,query
+Target_446,TS mRNA Construct_5,Target_lig_76,gentamicin_mol,5.54775342547956,support
+Target_446,TS mRNA Construct_5,Target_lig_8,KANAMYCIN B,5.45692576496647,support
+Target_446,TS mRNA Construct_5,Target_lig_540,Tobramycin,5.4778166823813095,support
+Target_446,TS mRNA Construct_5,Target_lig_1236,CRG,5.90483064856825,support
+Target_446,TS mRNA Construct_5,Target_lig_993,CRT,5.88306035344924,support
+Target_446,TS mRNA Construct_5,Target_lig_4,Neomycin,5.83923143813887,query
+Target_446,TS mRNA Construct_5,Target_lig_1116,Paromomycin_mol_mol,5.649558143464941,query
+Target_446,TS mRNA Construct_5,Target_lig_1238,CRK,5.82915179635669,query
+Target_446,TS mRNA Construct_5,Target_lig_147,CRP,5.95194682688439,query
+Target_149,Double stranded RNA seq,Target_lig_608,SL3 RNA_ligand5,5.086186147616281,support
+Target_149,Double stranded RNA seq,Target_lig_607,SL3 RNA_ligand4,5.49485002168009,support
+Target_149,Double stranded RNA seq,Target_lig_615,SL3 RNA_ligand12,5.07572071393812,support
+Target_149,Double stranded RNA seq,Target_lig_613,SL3 RNA_ligand10,5.29242982390206,support
+Target_149,Double stranded RNA seq,Target_lig_609,SL3 RNA_ligand6,5.08092190762393,support
+Target_149,Double stranded RNA seq,Target_lig_612,SL3 RNA_ligand9,5.65955588515988,query
+Target_149,Double stranded RNA seq,Target_lig_620,SL3 RNA_ligand17,2.95506845385084,query
+Target_149,Double stranded RNA seq,Target_lig_610,SL3 RNA_ligand7,3.72353819582676,query
+Target_149,Double stranded RNA seq,Target_lig_616,SL3 RNA_ligand13,4.92081875395238,query
+Target_149,Double stranded RNA seq,Target_lig_614,SL3 RNA_ligand11,4.950781977329821,query
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_149,Neocarzinostatin_chromophore_derivative_1,4.85387196432176,support
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_151,Neocarzinostatin_chromophore_derivative_3,4.88605664769316,support
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_148,neocarzinostatin,4.85387196432176,support
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_150,Neocarzinostatin_chromophore_derivative_2,4.85387196432176,support
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_152,Neocarzinostatin_chromophore_derivative_5,5.09691001300806,support
+Target_20,RNA_Str_HIV-2 TAR,Target_lig_153,Neocarzinostatin_chromophore_derivative_6,5.045757490560679,query
+Target_283,Oligonucleotide 4,Target_lig_3,Hygromycin,3.536107011014089,support
+Target_283,Oligonucleotide 4,Target_lig_772,Apramycin,4.6382721639824105,support
+Target_283,Oligonucleotide 4,Target_lig_1270,Gentamycin,4.88605664769316,support
+Target_283,Oligonucleotide 4,Target_lig_1269,Sisomycin,5.397940008672039,support
+Target_283,Oligonucleotide 4,Target_lig_140,Geneticin,4.0268721464003,support
+Target_283,Oligonucleotide 4,Target_lig_63,Streptomycin,3.93930215964639,query
+Target_283,Oligonucleotide 4,Target_lig_1272,Kanamycin-A,4.3467874862246605,query
+Target_283,Oligonucleotide 4,Target_lig_540,Tobramycin,5.09691001300806,query
+Target_283,Oligonucleotide 4,Target_lig_4,Neomycin,5.52287874528034,query
+Target_283,Oligonucleotide 4,Target_lig_175,Amikacin,4.85387196432176,query
+Target_283,Oligonucleotide 4,Target_lig_1273,Ribostamycin,4.10790539730952,query
+Target_283,Oligonucleotide 4,Target_lig_1271,Netilmicin,4.46852108295774,query
+Target_443,"C19U,G20A SLI_mutant",Target_lig_8,KANAMYCIN B,7.0,support
+Target_443,"C19U,G20A SLI_mutant",Target_lig_175,Amikacin,7.15490195998574,support
+Target_443,"C19U,G20A SLI_mutant",Target_lig_540,Tobramycin,7.221848749616361,support
+Target_443,"C19U,G20A SLI_mutant",Target_lig_10,sisomicin,7.52287874528034,support
+Target_443,"C19U,G20A SLI_mutant",Target_lig_4,Neomycin,7.30102999566398,support
+Target_443,"C19U,G20A SLI_mutant",Target_lig_1116,Paromomycin_mol_mol,7.30102999566398,query
+Target_443,"C19U,G20A SLI_mutant",Target_lig_7,Kanamycin A,6.52287874528034,query
+Target_443,"C19U,G20A SLI_mutant",Target_lig_76,gentamicin_mol,7.15490195998574,query
+Target_443,"C19U,G20A SLI_mutant",Target_lig_220,Butirosin,6.82390874094432,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1159,Compd 37,4.2839966563652006,support
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_10,sisomicin,4.43179827593301,support
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1283,Compd 43,5.29242982390206,support
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1161,Compd 39,5.017728766960429,support
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_540,Tobramycin,4.187086643357141,support
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1158,Compd 35,5.09151498112135,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1162,Compd 41,5.0268721464003,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1155,Compd 32,4.60205999132796,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1251,Neomycin B,6.52287874528034,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1157,Compd 34,5.0268721464003,query
+Target_410,human tyrosine sulfotransferase mRNA,Target_lig_1156,Compd 33,5.79588001734408,query
+Target_66,HCV IRES Domain IIId,Target_lig_1158,Compd 35,5.5686362358410095,support
+Target_66,HCV IRES Domain IIId,Target_lig_1155,Compd 32,5.16749108729376,support
+Target_66,HCV IRES Domain II,Target_lig_1142,Benzimidazole11,5.769551078621731,support
+Target_66,HCV IRES Domain IIId,Target_lig_540,Tobramycin,5.65757731917779,support
+Target_66,HCV IRES Domain IIId,Target_lig_1159,Compd 37,5.6382721639824105,support
+Target_66,HCV IRES Domain IIId,Target_lig_1161,Compd 39,5.397940008672039,query
+Target_66,HCV IRES Domain II,Target_lig_226,Benzimidazole3ibis,4.76955107862173,query
+Target_66,HCV IRES Domain IIId,Target_lig_1156,Compd 33,6.15490195998574,query
+Target_66,HCV IRES Domain II,Target_lig_1141,Benzimidazole10,5.455931955649719,query
+Target_66,HCV IRES Domain IIId,Target_lig_1251,Neomycin B,5.53760200210104,query
+Target_66,HCV IRES Domain IIId,Target_lig_1160,Compd 38,5.6382721639824105,query
+Target_66,HCV IRES Domain II,Target_lig_225,Benzimidazole13ibis,6.14266750356873,query
+Target_66,HCV IRES Domain IIId,Target_lig_1282,Compd 42,5.69897000433602,query
+Target_66,HCV IRES Domain IIId,Target_lig_1157,Compd 34,6.602059991327961,query
+Target_66,HCV IRES Domain II,Target_lig_1143,Benzimidazole12,6.06550154875643,query
+Target_66,HCV IRES Domain IIId,Target_lig_10,sisomicin,6.585026652029179,query
+Target_146,SL3 RNA,Target_lig_611,SL3 RNA_ligand8,4.16749108729376,support
+Target_146,SL3 RNA,Target_lig_617,SL3 RNA_ligand14,4.48148606012211,support
+Target_146,SL3 RNA,Target_lig_612,SL3 RNA_ligand9,5.769551078621731,support
+Target_146,SL-3 of HIV-1_SITE,Target_lig_498,methylpiperazine derivative,4.958607314841769,support
+Target_146,HIV-1 genomic SL3 rna,Target_lig_580,NSC154020,3.92811799269387,support
+Target_146,SL-3 of HIV-1_SITE,Target_lig_1233,SL3_compound_6,5.82390874094432,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_574,Ruthenium_der,6.455931955649719,query
+Target_146,SL-3 of HIV-1_SITE,Target_lig_1234,SL3_compound_2,4.49485002168009,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_582,NSC657704,3.78781239559604,query
+Target_146,SL3 RNA,Target_lig_613,SL3 RNA_ligand10,5.3467874862246605,query
+Target_146,SL3 RNA,Target_lig_615,SL3 RNA_ligand12,4.95467702121334,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_571,dicarba_analog_1,6.481486060122111,query
+Target_146,SL-3 of HIV-1_SITE,Target_lig_1232,NSC119236,5.85387196432176,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_578,NSC11936,5.85387196432176,query
+Target_146,SL3 RNA,Target_lig_619,SL3 RNA_ligand16,4.29242982390206,query
+Target_146,SL3 RNA,Target_lig_614,SL3 RNA_ligand11,4.958607314841769,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_572,dicarba_analog_2,5.89619627904404,query
+Target_146,SL3 RNA,Target_lig_605,SL3 RNA_ligand1,3.78781239559604,query
+Target_146,SL3 RNA,Target_lig_616,SL3 RNA_ligand13,4.87942606879415,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_579,NSC123111,4.008773924307509,query
+Target_146,SL3 RNA,Target_lig_618,SL3 RNA_ligand15,4.35654732351381,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_24,quinoline_der,6.53760200210104,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_583,NSC61809,3.80410034759077,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_575,NSC54101,4.49485002168009,query
+Target_146,SL3 RNA,Target_lig_610,SL3 RNA_ligand7,5.0,query
+Target_146,SL3 RNA,Target_lig_608,SL3 RNA_ligand5,5.455931955649719,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_581,NSC121848,3.8696662315049903,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_570,carba_der,6.32790214206428,query
+Target_146,SL3 RNA,Target_lig_606,SL3 RNA_ligand3,4.958607314841769,query
+Target_146,SL3 RNA,Target_lig_620,SL3 RNA_ligand17,4.04575749056068,query
+Target_146,SL3 RNA,Target_lig_607,SL3 RNA_ligand4,5.95860731484177,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_584,acridine_new_derv,6.17392519729917,query
+Target_146,HIV-1 genomic SL3 rna,Target_lig_576,NSC18613,5.82390874094432,query
+Target_146,SL3 RNA,Target_lig_609,SL3 RNA_ligand6,5.30102999566398,query
+Target_408,HCV IRES Domain Iib,Target_lig_1160,Compd 38,4.92081875395238,support
+Target_408,HCV IRES Domain Iib,Target_lig_10,sisomicin,5.36653154442041,support
+Target_408,HCV IRES Domain Iib,Target_lig_1163,Compd 36,5.0268721464003,support
+Target_408,HCV IRES Domain Iib,Target_lig_1161,Compd 39,5.585026652029179,support
+Target_408,HCV IRES Domain Iib,Target_lig_1157,Compd 34,6.376750709602099,support
+Target_408,HCV IRES Domain Iib,Target_lig_1155,Compd 32,4.92081875395238,query
+Target_408,HCV IRES Domain Iib,Target_lig_1159,Compd 37,6.55284196865778,query
+Target_408,HCV IRES Domain Iib,Target_lig_1251,Neomycin B,5.53760200210104,query
+Target_408,HCV IRES Domain Iib,Target_lig_1162,Compd 41,5.455931955649719,query
+Target_408,HCV IRES Domain Iib,Target_lig_540,Tobramycin,5.5686362358410095,query
+Target_408,HCV IRES Domain Iib,Target_lig_1158,Compd 35,5.744727494896691,query
+Target_408,HCV IRES Domain Iib,Target_lig_1156,Compd 33,5.52287874528034,query
+Target_442,"G17A,G18A SLI_mutant",Target_lig_7,Kanamycin A,6.92081875395238,support
+Target_442,"G17A,G18A SLI_mutant",Target_lig_76,gentamicin_mol,7.0,support
+Target_442,"G17A,G18A SLI_mutant",Target_lig_540,Tobramycin,7.52287874528034,support
+Target_442,"G17A,G18A SLI_mutant",Target_lig_10,sisomicin,7.397940008672039,support
+Target_442,"G17A,G18A SLI_mutant",Target_lig_4,Neomycin,7.30102999566398,support
+Target_442,"G17A,G18A SLI_mutant",Target_lig_220,Butirosin,6.69897000433602,query
+Target_442,"G17A,G18A SLI_mutant",Target_lig_175,Amikacin,6.88605664769316,query
+Target_442,"G17A,G18A SLI_mutant",Target_lig_8,KANAMYCIN B,7.0,query
+Target_442,"G17A,G18A SLI_mutant",Target_lig_1116,Paromomycin_mol_mol,7.30102999566398,query

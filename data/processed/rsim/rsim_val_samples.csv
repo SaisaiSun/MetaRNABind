@@ -1,0 +1,45 @@
+target_rna_id,target_rna_name,molecule_id,molecule_name,pKd,set_type
+Target_63,Thymidylate synthase m-RNA,Target_lig_8,KANAMYCIN B,5.660548558693559,support
+Target_63,Thymidylate synthase m-RNA,Target_lig_540,Tobramycin,5.692932049338701,support
+Target_63,Thymidylate synthase m-RNA,Target_lig_1238,CRK,6.0236500209967305,support
+Target_63,Thymidylate synthase m-RNA,Target_lig_4,Neomycin,6.0565054840939005,support
+Target_63,Thymidylate synthase m-RNA,Target_lig_147,CRP,6.13489602535887,support
+Target_63,Thymidylate synthase m-RNA,Target_lig_993,CRT,6.08884239126002,query
+Target_63,Thymidylate synthase m-RNA,Target_lig_1236,CRG,6.07109230975605,query
+Target_63,Thymidylate synthase m-RNA,Target_lig_1116,Paromomycin_mol_mol,5.634324859544081,query
+Target_63,Thymidylate synthase m-RNA,Target_lig_76,gentamicin_mol,5.56575054760353,query
+Target_444,"G21A,A22G SLI_mutant",Target_lig_8,KANAMYCIN B,6.88605664769316,support
+Target_444,"G21A,A22G SLI_mutant",Target_lig_1116,Paromomycin_mol_mol,7.30102999566398,support
+Target_444,"G21A,A22G SLI_mutant",Target_lig_10,sisomicin,7.221848749616361,support
+Target_444,"G21A,A22G SLI_mutant",Target_lig_4,Neomycin,7.52287874528034,support
+Target_444,"G21A,A22G SLI_mutant",Target_lig_540,Tobramycin,7.15490195998574,support
+Target_444,"G21A,A22G SLI_mutant",Target_lig_76,gentamicin_mol,7.045757490560679,query
+Target_444,"G21A,A22G SLI_mutant",Target_lig_175,Amikacin,6.92081875395238,query
+Target_444,"G21A,A22G SLI_mutant",Target_lig_7,Kanamycin A,6.619788758288389,query
+Target_444,"G21A,A22G SLI_mutant",Target_lig_220,Butirosin,6.585026652029179,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_552,3-O-methyl-D-Adenosine,5.85387196432176,support
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_165,Adenine,1.78781239559604,support
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_551,D_Adenosine,5.65757731917779,support
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_553,D-guanosine,5.318758762624411,support
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_554,3-deoxy-D-Adenosine,5.09691001300806,support
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_560,L_Adenosine,1.69464863055338,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_557,D-adenosine triphosphate,2.5376020021010404,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_555,2-deoxy-D-Adenosine,2.85387196432176,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_556,D-uridine,2.63827216398241,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_559,2-O-methyl-D-Adenosine,1.88941028970075,query
+Target_142,Spiegelmer L-A42d RNA (58 mer),Target_lig_558,D-Cytidine,2.20760831050175,query
+Target_147,Antiterminator model RNA AM1A,Target_lig_1241,"Compound (4R,5S)-2",5.52287874528034,support
+Target_147,Antiterminator model RNA AM1A,Target_lig_1243,Compound cis-2,5.744727494896691,support
+Target_147,Antiterminator model RNA AM1A,Target_lig_1242,"Compound (4S,5R)-2",5.79588001734408,support
+Target_147,Antiterminator model RNA AM1A,Target_lig_585,racemic_oxazolidinones,4.88605664769316,support
+Target_147,Antiterminator model RNA AM1A,Target_lig_1240,"Compound (4S,5R)-1",4.79588001734408,support
+Target_147,Antiterminator model RNA AM1A,Target_lig_586,racemic_oxazolidinones_2,5.397940008672039,query
+Target_147,Antiterminator model RNA AM1A,Target_lig_1239,"Compound (4R,5S)-1",4.92081875395238,query
+Target_112,T box antiterminator RNA,Target_lig_1246,Neomycin_B,5.07058107428571,support
+Target_112,T box antiterminator RNA,Target_lig_63,Streptomycin,3.10237290870956,support
+Target_112,T box antiterminator RNA,Target_lig_76,gentamicin_mol_c,3.9208187539523705,support
+Target_112,T box antiterminator RNA,Target_lig_8,KANAMYCIN B,3.82390874094432,support
+Target_112,T box antiterminator RNA,Target_lig_540,Tobramycin,4.420216403383191,support
+Target_112,T box antiterminator RNA,Target_lig_7,Kanamycin A,3.67778070526608,query
+Target_112,T box antiterminator RNA,Target_lig_1116,Paromomycin_mol_mol,4.30102999566398,query
+Target_112,T box antiterminator RNA,Target_lig_175,Amikacin,3.11918640771921,query

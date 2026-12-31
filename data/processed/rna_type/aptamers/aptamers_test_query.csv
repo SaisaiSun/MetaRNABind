@@ -1,0 +1,29 @@
+Entry_ID,SMILES,Target_RNA_sequence,Molecule_name,Molecule_ID,Target_RNA_name,Target_RNA_ID,pKd,split_type,train_test
+2499,O=C(Nc1ccc(cc1)C(=O)C)OC[C@H]1OC(=O)NC1CN1CCN(CC1)c1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,"Compound (4R,5S)-2",Target_lig_1241,Antiterminator model RNA AM1A,Target_147,5.52287874528034,query,test
+2498,O=C(Cc1ccccc1)OCC1OC(=O)N[C@H]1CN1CCN(CC1)c1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,"Compound (4S,5R)-1",Target_lig_1240,Antiterminator model RNA AM1A,Target_147,4.79588001734408,query,test
+2497,O=C(Cc1ccccc1)OC[C@H]1OC(=O)NC1CN1CCN(CC1)c1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,"Compound (4R,5S)-1",Target_lig_1239,Antiterminator model RNA AM1A,Target_147,4.92081875395238,query,test
+2501,O=C(Nc1ccc(cc1)C(=O)C)OC[C@H]1OC(=O)N[C@H]1CN1CCN(CC1)c1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,Compound cis-2,Target_lig_1243,Antiterminator model RNA AM1A,Target_147,5.74472749489669,query,test
+1173,C[N+]1=C(C=CC2=CC=CC=C21)/C=C/C3=CC4=CC=CC=C4N3,UGGGGGACGGGUAGGGGCGGGAGGUAGGGG,Methylquinolinium 15,Target_lig_670,A10-RNA-WT QGRS in ADAM10 mRNA,Target_196,5.46852108295774,query,test
+1179,CCN1C2=C(C=CC=C2)C2=C1C=CC(C=CC1=CC(N3CC[NH+](C)CC3)=C3C=CC=CC3=[N+]1C)=C2,UGGGGGACGGGUAGGGGCGGGAGGUAGGGG,Methylquinolinium 24,Target_lig_674,A10-RNA-WT QGRS in ADAM10 mRNA,Target_196,5.30980391997149,query,test
+1174,CCN1C2=C(C=C(C=C2)/C=C/C3=[N+](C4=CC=CC=C4C=C3)C)C5=CC=CC=C51,UGGGGGACGGGUAGGGGCGGGAGGUAGGGG,Methylquinolinium 16,Target_lig_671,A10-RNA-WT QGRS in ADAM10 mRNA,Target_196,4.71669877129645,query,test
+919,OCc1ccc(cc1)CCc1ccc(cc1)CO[C@H]1[C@@H](C[C@H](N)[C@@H](O)[C@@H]1O)N,CGCGCAGUGUAGCGCG,DOS_der_4,Target_lig_549,RNA_XX,Target_137,3.0,query,test
+918,[C@H]1([C@@H]([C@H](O)[C@H]([C@H](C1)N#N)O)OCc1ccc(cc1)c1ccc(cc1)CO[C@H]1[C@H](C[C@@H]([C@@H](O)[C@@H]1O)N#N)N#N)N#N,CGCGCAGUGUAGCGCG,DOS_der_3,Target_lig_548,RNA_XX,Target_137,3.60205999132796,query,test
+915,C1[C@@H](N)[C@@H](O)[C@H]([C@@H]([C@H]1N)OCSc1ccnc2c1ccc(c2)C(F)(F)F)O,CGCGCAGUGUAGCGCG,DOS,Target_lig_383,RNA_XX,Target_137,3.0,query,test
+921,[C@H]1([C@H](OCCCCCCCCCCCCO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@H]2O)N)[C@H](O)[C@H]([C@@H](C1)N)O)N,CGCGCAGUAGUAGCGCG,DOS_der_1,Target_lig_546,RNA_XXI,Target_138,4.95860731484177,query,test
+923,[C@H]1([C@@H]([C@H](O)[C@H]([C@H](C1)N#N)O)OCc1ccc(cc1)c1ccc(cc1)CO[C@H]1[C@H](C[C@@H]([C@@H](O)[C@@H]1O)N#N)N#N)N#N,CGCGCAGUAGUAGCGCG,DOS_der_3,Target_lig_548,RNA_XXI,Target_138,3.60205999132796,query,test
+920,C1[C@@H](N)[C@@H](O)[C@H]([C@@H]([C@H]1N)OCSc1ccnc2c1ccc(c2)C(F)(F)F)O,CGCGCAGUAGUAGCGCG,DOS,Target_lig_383,RNA_XXI,Target_138,3.0,query,test
+929,OCc1ccc(cc1)CCc1ccc(cc1)CO[C@H]1[C@@H](C[C@H](N)[C@@H](O)[C@@H]1O)N,CGCGCAGUCAGUAGCGCG,DOS_der_4,Target_lig_549,RNA_XXII,Target_139,3.0,query,test
+926,[C@H]1([C@H](OCCCCCCCCCCCCO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@H]2O)N)[C@H](O)[C@H]([C@@H](C1)N)O)N,CGCGCAGUCAGUAGCGCG,DOS_der_1,Target_lig_546,RNA_XXII,Target_139,5.09691001300806,query,test
+928,[C@H]1([C@@H]([C@H](O)[C@H]([C@H](C1)N#N)O)OCc1ccc(cc1)c1ccc(cc1)CO[C@H]1[C@H](C[C@@H]([C@@H](O)[C@@H]1O)N#N)N#N)N#N,CGCGCAGUCAGUAGCGCG,DOS_der_3,Target_lig_548,RNA_XXII,Target_139,3.60205999132796,query,test
+912,[C@H]1([C@H](OCc2ccc(cc2)CCc2ccc(cc2)CO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@@H]2O)N)[C@@H](O)[C@@H]([C@H](C1)N)O)N,CGCGCGUGUGCGCG,DOS_der_2,Target_lig_547,RNA_XIX,Target_136,4.79588001734408,query,test
+910,C1[C@@H](N)[C@@H](O)[C@H]([C@@H]([C@H]1N)OCSc1ccnc2c1ccc(c2)C(F)(F)F)O,CGCGCGUGUGCGCG,DOS,Target_lig_383,RNA_XIX,Target_136,3.0,query,test
+913,[C@H]1([C@@H]([C@H](O)[C@H]([C@H](C1)N#N)O)OCc1ccc(cc1)c1ccc(cc1)CO[C@H]1[C@H](C[C@@H]([C@@H](O)[C@@H]1O)N#N)N#N)N#N,CGCGCGUGUGCGCG,DOS_der_3,Target_lig_548,RNA_XIX,Target_136,3.60205999132796,query,test
+2405,C[N+](CCN[N+]1(C)CCCc2c1cccc2)(C)C,AUCACCUCCUUA,SL3_compound_6,Target_lig_1233,Single_stranded_RNA,Target_437,5.10790539730952,query,test
+2407,CC1=C(C(=O)C2=C(C1=O)N3C[C@H]4[C@@H](C3=C2COC(=O)N)N4C)OC,AUCACCUCCUUA,methyl_carbamate derivative,Target_lig_499,Single_stranded_RNA,Target_437,2.30980391997149,query,test
+2403,Coc1ccc2c(c1)c(Nc1ccc(c(c1)CN1CCN(CC1)C)O)c1c(n2)cc(cc1)Cl,AUCACCUCCUUA,Acridine_derivative_2 (AD2),Target_lig_1231,Single_stranded_RNA,Target_437,5.52287874528034,query,test
+2401,CC1=NC2=NC(=NN2C(=C1)N3CCN(CC3)C)C4=CC=C(C=C4)Cl,AUCACCUCCUUA,methylpiperazine derivative,Target_lig_498,Duplex RNA,Target_436,4.16115090926274,query,test
+2402,CC1=C(C(=O)C2=C(C1=O)N3C[C@H]4[C@@H](C3=C2COC(=O)N)N4C)OC,AUCACCUCCUUA,methyl_carbamate derivative,Target_lig_499,Duplex RNA,Target_436,3.46218090492673,query,test
+2400,C[N+](CCN[N+]1(C)CCCc2c1cccc2)(C)C,AUCACCUCCUUA,SL3_compound_6,Target_lig_1233,Duplex RNA,Target_436,5.21467016498923,query,test
+385,CN(C)C1=CC=C(C=C1)C(=C2C=CC(=[N+](C)C)C=C2)C3=CC=CC=C3.[Cl-],GGGAAGGGAAGAAACUGCGGCUUCGGCCGGCUUCCC,Malachite green,Target_lig_308,Aptamer,Target_6,7.30102999566398,query,test
+2113,CN(C)C1=CC2=C(C=C1)C=C3C=CC(=[N+](C)C)C=C3O2.[Cl-],GGGAAGGGAAGAAACUGCGGCUUCGGCCGGCUUCCC,Pyronin Y,Target_lig_1152,Aptamer,Target_6,6.64781748188864,query,test
+92,C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)O)O)O)N,GGGAAGGGAAGAAACUGCGGCUUCGGCCGGCUUCCC,AMP,Target_lig_66,RNA_Aptamer,Target_6,8.30102565274088,query,test

@@ -1,0 +1,82 @@
+target_rna_id,target_rna_name,molecule_id,molecule_name,pKd,set_type
+Target_150,single stranded RNA seq,Target_lig_609,SL3 RNA_ligand6,4.928117992693879,support
+Target_150,single stranded RNA seq,Target_lig_608,SL3 RNA_ligand5,5.022276394711151,support
+Target_150,single stranded RNA seq,Target_lig_620,SL3 RNA_ligand17,3.21896306137887,support
+Target_150,single stranded RNA seq,Target_lig_616,SL3 RNA_ligand13,5.1249387366083,support
+Target_150,single stranded RNA seq,Target_lig_612,SL3 RNA_ligand9,5.69897000433602,support
+Target_150,single stranded RNA seq,Target_lig_614,SL3 RNA_ligand11,5.05060999335509,query
+Target_150,single stranded RNA seq,Target_lig_613,SL3 RNA_ligand10,5.387216143280259,query
+Target_150,single stranded RNA seq,Target_lig_610,SL3 RNA_ligand7,3.55284196865778,query
+Target_150,single stranded RNA seq,Target_lig_615,SL3 RNA_ligand12,4.85387196432176,query
+Target_150,single stranded RNA seq,Target_lig_607,SL3 RNA_ligand4,5.65757731917779,query
+Target_282,Oligonucleotide 3,Target_lig_1270,Gentamycin,4.79588001734408,support
+Target_282,Oligonucleotide 3,Target_lig_4,Neomycin,5.397940008672039,support
+Target_282,Oligonucleotide 3,Target_lig_1273,Ribostamycin,4.04575749056068,support
+Target_282,Oligonucleotide 3,Target_lig_540,Tobramycin,5.09691001300806,support
+Target_282,Oligonucleotide 3,Target_lig_772,Apramycin,4.657577319177791,support
+Target_282,Oligonucleotide 3,Target_lig_175,Amikacin,4.82390874094432,query
+Target_282,Oligonucleotide 3,Target_lig_140,Geneticin,3.99567862621736,query
+Target_282,Oligonucleotide 3,Target_lig_3,Hygromycin,3.58335949266172,query
+Target_282,Oligonucleotide 3,Target_lig_63,Streptomycin,3.8728952016351896,query
+Target_282,Oligonucleotide 3,Target_lig_1271,Netilmicin,4.45593195564972,query
+Target_282,Oligonucleotide 3,Target_lig_1269,Sisomycin,5.397940008672039,query
+Target_282,Oligonucleotide 3,Target_lig_1272,Kanamycin-A,4.35654732351381,query
+Target_266,Pre-miR-372,Target_lig_775,PA-1,6.82390874094432,support
+Target_266,Pre-miR-372,Target_lig_763,Neomycin-3b,4.30016227413275,support
+Target_266,Pre-miR-372,Target_lig_755,Neomycin_nucleobase_3e,4.79588001734408,support
+Target_266,Pre-miR-372,Target_lig_761,Neomycin-S,4.79588001734408,support
+Target_266,Pre-miR-372,Target_lig_769,Neomycin-4d,4.39254497678533,support
+Target_266,Pre-miR-372,Target_lig_766,Neomycin-4a,4.56066730616974,query
+Target_266,Pre-miR-372,Target_lig_759,Neomycin_nucleobase_3i,4.33629907461035,query
+Target_266,Pre-miR-372,Target_lig_757,Neomycin_nucleobase_3g,4.70553377383841,query
+Target_266,Pre-miR-372,Target_lig_770,Neomycin-4e,4.490797477668901,query
+Target_266,Pre-miR-372,Target_lig_760,Neomycin_nucleobase_3j,4.82973828460504,query
+Target_266,Pre-miR-372,Target_lig_753,Neomycin_nucleobase_3c,3.2240256688706297,query
+Target_266,Pre-miR-372,Target_lig_776,PA-2,6.275724130399211,query
+Target_266,Pre-miR-372,Target_lig_752,Neomycin_nucleobase_3b,2.97881070093006,query
+Target_266,Pre-miR-372,Target_lig_762,Neomycin-3a,4.279840696594039,query
+Target_266,Pre-miR-372,Target_lig_771,Neomycin-4f,4.63078414258986,query
+Target_266,Pre-miR-372,Target_lig_751,Neomycin_nucleobase_3a,3.31425826139774,query
+Target_266,Pre-miR-372,Target_lig_4,Neomycin,2.13076828026902,query
+Target_266,Pre-miR-372,Target_lig_773,Neamine-6b,3.4948500216800897,query
+Target_266,Pre-miR-372,Target_lig_767,Neomycin-4b,4.58670023591875,query
+Target_266,Pre-miR-372,Target_lig_756,Neomycin_nucleobase_3f,4.85698519974591,query
+Target_266,Pre-miR-372,Target_lig_764,Neomycin-3c,4.64781748188864,query
+Target_266,Pre-miR-372,Target_lig_768,Neomycin-4c,4.471083299722349,query
+Target_266,Pre-miR-372,Target_lig_758,Neomycin_nucleobase_3h,4.72353819582676,query
+Target_266,Pre-miR-372,Target_lig_754,Neomycin_nucleobase_3d,3.8386319977650296,query
+Target_266,Pre-miR-372,Target_lig_777,PA-3,5.939302159646389,query
+Target_266,Pre-miR-372,Target_lig_765,Neomycin-3d,4.5686362358410095,query
+Target_266,Pre-miR-372,Target_lig_774,2-DOS-6c,3.16877030613294,query
+Target_266,Pre-miR-372,Target_lig_772,Apramycin-6a,3.68193666503724,query
+Target_411,Tetracycline riboswitch,Target_lig_1166,cmt6,8.55752023093555,support
+Target_411,Tetracycline riboswitch,Target_lig_496,dox,6.928117992693879,support
+Target_411,Tetracycline riboswitch,Target_lig_1173,atc,8.455931955649719,support
+Target_411,Tetracycline riboswitch,Target_lig_1169,otc,8.74957999769111,support
+Target_411,Tetracycline riboswitch,Target_lig_1168,cmt2,8.00877392430751,support
+Target_411,Tetracycline riboswitch,Target_lig_1164,cltc,9.24184537803261,query
+Target_411,Tetracycline riboswitch,Target_lig_18,san,7.65364702554936,query
+Target_411,Tetracycline riboswitch,Target_lig_1171,cmt8,6.26201267366657,query
+Target_411,Tetracycline riboswitch,Target_lig_1167,cmt5,9.00436480540245,query
+Target_411,Tetracycline riboswitch,Target_lig_1165,cmt1,8.705533773838411,query
+Target_80,HIV-1 RRE IIB,Target_lig_711,p-Terphenyl 6b,6.221848749616361,support
+Target_80,HIV-1 RRE,Target_lig_244,CMC7_diphenylfuran,7.0,support
+Target_80,RRE-RNA,Target_lig_1287,Kanamycin B,5.2518119729938,support
+Target_80,RRE-RNA,Target_lig_5,Paromomycin,5.08092190762393,support
+Target_80,HIV-1 RRE,Target_lig_243,CMC6_diphenylfuran,5.30102999566398,support
+Target_80,RRE-RNA,Target_lig_1246,Neomycin_B,6.82390874094432,query
+Target_80,RRE-RNA,Target_lig_540,Tobramycin,5.52287874528034,query
+Target_80,HIV-1 RRE,Target_lig_245,CMC8_diphenylfuran,5.79588001734408,query
+Target_80,"HIV-1 RRE IIB, 100-fold Excess tRNA",Target_lig_694,Clomiphene,5.22184874961636,query
+Target_80,HIV-1 RRE IIB,Target_lig_695,Cyproheptadine,5.744727494896691,query
+Target_80,RRE-RNA,Target_lig_7,Kanamycin A,3.1249387366082995,query
+Target_80,RRE-RNA,Target_lig_63,Streptomycin,6.0,query
+Target_441,"U15C,U16C SLI_mutant",Target_lig_1116,Paromomycin_mol_mol,7.397940008672039,support
+Target_441,"U15C,U16C SLI_mutant",Target_lig_10,sisomicin,7.397940008672039,support
+Target_441,"U15C,U16C SLI_mutant",Target_lig_175,Amikacin,7.15490195998574,support
+Target_441,"U15C,U16C SLI_mutant",Target_lig_7,Kanamycin A,6.53760200210104,support
+Target_441,"U15C,U16C SLI_mutant",Target_lig_76,gentamicin_mol,7.221848749616361,support
+Target_441,"U15C,U16C SLI_mutant",Target_lig_8,KANAMYCIN B,6.95860731484177,query
+Target_441,"U15C,U16C SLI_mutant",Target_lig_220,Butirosin,6.69897000433602,query
+Target_441,"U15C,U16C SLI_mutant",Target_lig_540,Tobramycin,7.045757490560679,query
+Target_441,"U15C,U16C SLI_mutant",Target_lig_4,Neomycin,7.15490195998574,query

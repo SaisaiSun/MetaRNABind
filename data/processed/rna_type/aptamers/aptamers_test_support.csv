@@ -1,0 +1,20 @@
+Entry_ID,SMILES,Target_RNA_sequence,Molecule_name,Molecule_ID,Target_RNA_name,Target_RNA_ID,pKd,split_type,train_test
+970,C1(=O)O[C@H]([C@H](N1)CN1CCN(CC1)c1ccccc1)COC(=O)Cc1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,racemic_oxazolidinones,Target_lig_585,Antiterminator model RNA AM1A,Target_147,4.88605664769316,support,test
+971,C1(=O)O[C@H]([C@H](N1)CN1CCN(CC1)c1ccccc1)COC(=O)Nc1ccc(cc1)C(=O)C,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,racemic_oxazolidinones_2,Target_lig_586,Antiterminator model RNA AM1A,Target_147,5.39794000867204,support,test
+2500,O=C(Nc1ccc(cc1)C(=O)C)OCC1OC(=O)N[C@H]1CN1CCN(CC1)c1ccccc1,GAGGGUGGAACCGCGCUUCGGCGUCCCUC,"Compound (4S,5R)-2",Target_lig_1242,Antiterminator model RNA AM1A,Target_147,5.79588001734408,support,test
+1176,C[NH+]1CCN(CC1)C1=C2C=CC=CC2=[N+](C)C(C=CC2=CC3=CC=CC=C3N2)=C1,UGGGGGACGGGUAGGGGCGGGAGGUAGGGG,Methylquinolinium 23,Target_lig_673,A10-RNA-WT QGRS in ADAM10 mRNA,Target_196,5.74472749489669,support,test
+1175,C[NH+]1CCN(CC1)C1=C2C=CC=CC2=[N+](C)C(C=CC2=CC=C(C=C2)N2CCOCC2)=C1,UGGGGGACGGGUAGGGGCGGGAGGUAGGGG,Methylquinolinium 22,Target_lig_672,A10-RNA-WT QGRS in ADAM10 mRNA,Target_196,5.58502665202918,support,test
+916,[C@H]1([C@H](OCCCCCCCCCCCCO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@H]2O)N)[C@H](O)[C@H]([C@@H](C1)N)O)N,CGCGCAGUGUAGCGCG,DOS_der_1,Target_lig_546,RNA_XX,Target_137,4.95860731484177,support,test
+917,[C@H]1([C@H](OCc2ccc(cc2)CCc2ccc(cc2)CO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@@H]2O)N)[C@@H](O)[C@@H]([C@H](C1)N)O)N,CGCGCAGUGUAGCGCG,DOS_der_2,Target_lig_547,RNA_XX,Target_137,5.22184874961636,support,test
+922,[C@H]1([C@H](OCc2ccc(cc2)CCc2ccc(cc2)CO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@@H]2O)N)[C@@H](O)[C@@H]([C@H](C1)N)O)N,CGCGCAGUAGUAGCGCG,DOS_der_2,Target_lig_547,RNA_XXI,Target_138,5.22184874961636,support,test
+924,OCc1ccc(cc1)CCc1ccc(cc1)CO[C@H]1[C@@H](C[C@H](N)[C@@H](O)[C@@H]1O)N,CGCGCAGUAGUAGCGCG,DOS_der_4,Target_lig_549,RNA_XXI,Target_138,3.0,support,test
+925,C1[C@@H](N)[C@@H](O)[C@H]([C@@H]([C@H]1N)OCSc1ccnc2c1ccc(c2)C(F)(F)F)O,CGCGCAGUCAGUAGCGCG,DOS,Target_lig_383,RNA_XXII,Target_139,3.0,support,test
+927,[C@H]1([C@H](OCc2ccc(cc2)CCc2ccc(cc2)CO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@@H]2O)N)[C@@H](O)[C@@H]([C@H](C1)N)O)N,CGCGCAGUCAGUAGCGCG,DOS_der_2,Target_lig_547,RNA_XXII,Target_139,5.22184874961636,support,test
+911,[C@H]1([C@H](OCCCCCCCCCCCCO[C@H]2[C@@H](C[C@H](N)[C@@H](O)[C@H]2O)N)[C@H](O)[C@H]([C@@H](C1)N)O)N,CGCGCGUGUGCGCG,DOS_der_1,Target_lig_546,RNA_XIX,Target_136,4.46852108295774,support,test
+914,OCc1ccc(cc1)CCc1ccc(cc1)CO[C@H]1[C@@H](C[C@H](N)[C@@H](O)[C@@H]1O)N,CGCGCGUGUGCGCG,DOS_der_4,Target_lig_549,RNA_XIX,Target_136,3.0,support,test
+2406,CC1=NC2=NC(=NN2C(=C1)N3CCN(CC3)C)C4=CC=C(C=C4)Cl,AUCACCUCCUUA,methylpiperazine derivative,Target_lig_498,Single_stranded_RNA,Target_437,3.55909091793478,support,test
+2404,CCOC(=O)C1=C2C=CC=CN2C3=C1C(=O)C4=CC=CC=C4C3=O,AUCACCUCCUUA,NSC119236,Target_lig_1232,Single_stranded_RNA,Target_437,5.63827216398241,support,test
+2399,CCOC(=O)C1=C2C=CC=CN2C3=C1C(=O)C4=CC=CC=C4C3=O,AUCACCUCCUUA,NSC119236,Target_lig_1232,Duplex RNA,Target_436,5.52287874528034,support,test
+2398,Coc1ccc2c(c1)c(Nc1ccc(c(c1)CN1CCN(CC1)C)O)c1c(n2)cc(cc1)Cl,AUCACCUCCUUA,Acridine_derivative_2 (AD2),Target_lig_1231,Duplex RNA,Target_436,6.06048074738138,support,test
+91,C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N,GGGAAGGGAAGAAACUGCGGCUUCGGCCGGCUUCCC,ATP,Target_lig_65,RNA_Aptamer,Target_6,5.39794000867204,support,test
+2112,CN(C)C1=CC2=C(C=C1)C(=C3C=CC(=[N+](C)C)C=C3O2)C4=CC=CC=C4,GGGAAGGGAAGAAACUGCGGCUUCGGCCGGCUUCCC,Tetramethylrosamine (TMR),Target_lig_1151,Aptamer,Target_6,7.30102999566398,support,test
