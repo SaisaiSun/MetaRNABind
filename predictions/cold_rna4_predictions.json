@@ -1,0 +1,1564 @@
+{
+  "config": {
+    "train_step": 10,
+    "test_step": 10,
+    "best_epoch": 3,
+    "reg_lr": 4.5e-05,
+    "meta_lr": 4.75e-05,
+    "test_shuffle_seed": 98400092,
+    "val_shuffle_seed": 860976294
+  },
+  "overall_metrics": {
+    "mse": 1.042134,
+    "ci": 0.804156,
+    "r2": 0.491329,
+    "pearson": 0.783355,
+    "spearman": 0.762121
+  },
+  "per_task_metrics": {
+    "Target_149": {
+      "n_support": 5,
+      "n_query": 5,
+      "MSE": 1.386501,
+      "RMSE": 1.177498,
+      "R2": -0.423055,
+      "CI": -0.3772,
+      "PCC": -0.2965,
+      "Spearman": -0.3
+    },
+    "Target_150": {
+      "n_support": 5,
+      "n_query": 5,
+      "MSE": 1.167551,
+      "RMSE": 1.080533,
+      "R2": -0.308433,
+      "CI": -0.065057,
+      "PCC": -0.080462,
+      "Spearman": -0.1
+    },
+    "Target_284": {
+      "n_support": 6,
+      "n_query": 7,
+      "MSE": 0.299562,
+      "RMSE": 0.547323,
+      "R2": -0.920114,
+      "CI": -0.507318,
+      "PCC": -0.385286,
+      "Spearman": -0.612637
+    },
+    "Target_3": {
+      "n_support": 121,
+      "n_query": 118,
+      "MSE": 1.160048,
+      "RMSE": 1.077055,
+      "R2": 0.354633,
+      "CI": 0.766892,
+      "PCC": 0.768373,
+      "Spearman": 0.736652
+    },
+    "Target_345": {
+      "n_support": 5,
+      "n_query": 6,
+      "MSE": 1.539718,
+      "RMSE": 1.240854,
+      "R2": -12.021436,
+      "CI": -0.204553,
+      "PCC": 0.022965,
+      "Spearman": -0.231908
+    },
+    "Target_409": {
+      "n_support": 7,
+      "n_query": 8,
+      "MSE": 0.37821,
+      "RMSE": 0.614988,
+      "R2": -1.185825,
+      "CI": -0.352543,
+      "PCC": -0.363975,
+      "Spearman": 0.0
+    },
+    "Target_411": {
+      "n_support": 5,
+      "n_query": 5,
+      "MSE": 1.199317,
+      "RMSE": 1.095133,
+      "R2": -1.404245,
+      "CI": -0.819017,
+      "PCC": -0.853321,
+      "Spearman": -0.5
+    },
+    "Target_443": {
+      "n_support": 4,
+      "n_query": 5,
+      "MSE": 0.125916,
+      "RMSE": 0.354847,
+      "R2": -0.450491,
+      "CI": -0.080694,
+      "PCC": 0.154379,
+      "Spearman": -0.153897
+    },
+    "Target_63": {
+      "n_support": 4,
+      "n_query": 5,
+      "MSE": 0.049239,
+      "RMSE": 0.221899,
+      "R2": -0.176535,
+      "CI": 0.841926,
+      "PCC": 0.842542,
+      "Spearman": 0.9
+    },
+    "Target_64": {
+      "n_support": 7,
+      "n_query": 8,
+      "MSE": 1.115346,
+      "RMSE": 1.0561,
+      "R2": -2.211383,
+      "CI": -0.339446,
+      "PCC": -0.449231,
+      "Spearman": -0.214286
+    },
+    "Target_99": {
+      "n_support": 6,
+      "n_query": 7,
+      "MSE": 0.96146,
+      "RMSE": 0.980541,
+      "R2": -0.409868,
+      "CI": 0.240938,
+      "PCC": 0.325874,
+      "Spearman": 0.321429
+    }
+  },
+  "predictions": [
+    {
+      "target_rna_id": "Target_149",
+      "sample_idx": 0,
+      "true_pKd": 5.0809,
+      "pred_pKd": 4.2436,
+      "error": -0.8374,
+      "abs_error": 0.8374
+    },
+    {
+      "target_rna_id": "Target_149",
+      "sample_idx": 1,
+      "true_pKd": 2.9551,
+      "pred_pKd": 5.1852,
+      "error": 2.2302,
+      "abs_error": 2.2302
+    },
+    {
+      "target_rna_id": "Target_149",
+      "sample_idx": 2,
+      "true_pKd": 5.6596,
+      "pred_pKd": 4.6304,
+      "error": -1.0292,
+      "abs_error": 1.0292
+    },
+    {
+      "target_rna_id": "Target_149",
+      "sample_idx": 3,
+      "true_pKd": 3.7235,
+      "pred_pKd": 4.1689,
+      "error": 0.4454,
+      "abs_error": 0.4454
+    },
+    {
+      "target_rna_id": "Target_149",
+      "sample_idx": 4,
+      "true_pKd": 4.9508,
+      "pred_pKd": 4.9553,
+      "error": 0.0045,
+      "abs_error": 0.0045
+    },
+    {
+      "target_rna_id": "Target_150",
+      "sample_idx": 0,
+      "true_pKd": 4.9281,
+      "pred_pKd": 4.3296,
+      "error": -0.5985,
+      "abs_error": 0.5985
+    },
+    {
+      "target_rna_id": "Target_150",
+      "sample_idx": 1,
+      "true_pKd": 3.219,
+      "pred_pKd": 5.2424,
+      "error": 2.0234,
+      "abs_error": 2.0234
+    },
+    {
+      "target_rna_id": "Target_150",
+      "sample_idx": 2,
+      "true_pKd": 5.699,
+      "pred_pKd": 4.71,
+      "error": -0.989,
+      "abs_error": 0.989
+    },
+    {
+      "target_rna_id": "Target_150",
+      "sample_idx": 3,
+      "true_pKd": 3.5528,
+      "pred_pKd": 4.1907,
+      "error": 0.6379,
+      "abs_error": 0.6379
+    },
+    {
+      "target_rna_id": "Target_150",
+      "sample_idx": 4,
+      "true_pKd": 5.0506,
+      "pred_pKd": 5.0704,
+      "error": 0.0198,
+      "abs_error": 0.0198
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 0,
+      "true_pKd": 5.0969,
+      "pred_pKd": 4.4616,
+      "error": -0.6353,
+      "abs_error": 0.6353
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 1,
+      "true_pKd": 4.9431,
+      "pred_pKd": 4.6368,
+      "error": -0.3063,
+      "abs_error": 0.3063
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 2,
+      "true_pKd": 4.0,
+      "pred_pKd": 4.6152,
+      "error": 0.6152,
+      "abs_error": 0.6152
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 3,
+      "true_pKd": 4.4841,
+      "pred_pKd": 4.5896,
+      "error": 0.1055,
+      "abs_error": 0.1055
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 4,
+      "true_pKd": 4.0,
+      "pred_pKd": 4.6843,
+      "error": 0.6843,
+      "abs_error": 0.6843
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 5,
+      "true_pKd": 4.2924,
+      "pred_pKd": 5.1508,
+      "error": 0.8584,
+      "abs_error": 0.8584
+    },
+    {
+      "target_rna_id": "Target_284",
+      "sample_idx": 6,
+      "true_pKd": 4.5143,
+      "pred_pKd": 4.5834,
+      "error": 0.0692,
+      "abs_error": 0.0692
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 0,
+      "true_pKd": 8.0,
+      "pred_pKd": 4.5066,
+      "error": -3.4934,
+      "abs_error": 3.4934
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 1,
+      "true_pKd": 3.6737,
+      "pred_pKd": 3.1478,
+      "error": -0.5259,
+      "abs_error": 0.5259
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 2,
+      "true_pKd": 4.6198,
+      "pred_pKd": 4.765,
+      "error": 0.1452,
+      "abs_error": 0.1452
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 3,
+      "true_pKd": 4.7696,
+      "pred_pKd": 4.456,
+      "error": -0.3135,
+      "abs_error": 0.3135
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 4,
+      "true_pKd": 2.0,
+      "pred_pKd": 3.4345,
+      "error": 1.4345,
+      "abs_error": 1.4345
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 5,
+      "true_pKd": 5.4437,
+      "pred_pKd": 4.6016,
+      "error": -0.8421,
+      "abs_error": 0.8421
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 6,
+      "true_pKd": 3.0,
+      "pred_pKd": 3.2916,
+      "error": 0.2916,
+      "abs_error": 0.2916
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 7,
+      "true_pKd": 4.4949,
+      "pred_pKd": 4.4735,
+      "error": -0.0214,
+      "abs_error": 0.0214
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 8,
+      "true_pKd": 3.6576,
+      "pred_pKd": 3.3273,
+      "error": -0.3303,
+      "abs_error": 0.3303
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 9,
+      "true_pKd": 3.3556,
+      "pred_pKd": 2.9123,
+      "error": -0.4433,
+      "abs_error": 0.4433
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 10,
+      "true_pKd": 3.3098,
+      "pred_pKd": 3.29,
+      "error": -0.0198,
+      "abs_error": 0.0198
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 11,
+      "true_pKd": 6.3565,
+      "pred_pKd": 4.1903,
+      "error": -2.1662,
+      "abs_error": 2.1662
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 12,
+      "true_pKd": 4.8239,
+      "pred_pKd": 5.28,
+      "error": 0.456,
+      "abs_error": 0.456
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 13,
+      "true_pKd": 5.5686,
+      "pred_pKd": 4.3638,
+      "error": -1.2048,
+      "abs_error": 1.2048
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 14,
+      "true_pKd": 3.6904,
+      "pred_pKd": 3.5163,
+      "error": -0.1741,
+      "abs_error": 0.1741
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 15,
+      "true_pKd": 5.7959,
+      "pred_pKd": 4.7116,
+      "error": -1.0842,
+      "abs_error": 1.0842
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 16,
+      "true_pKd": 3.5114,
+      "pred_pKd": 3.1232,
+      "error": -0.3882,
+      "abs_error": 0.3882
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 17,
+      "true_pKd": 5.2291,
+      "pred_pKd": 4.7135,
+      "error": -0.5156,
+      "abs_error": 0.5156
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 18,
+      "true_pKd": 4.9101,
+      "pred_pKd": 4.3715,
+      "error": -0.5386,
+      "abs_error": 0.5386
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 19,
+      "true_pKd": 4.4089,
+      "pred_pKd": 4.4549,
+      "error": 0.0459,
+      "abs_error": 0.0459
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 20,
+      "true_pKd": 6.8861,
+      "pred_pKd": 5.4646,
+      "error": -1.4215,
+      "abs_error": 1.4215
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 21,
+      "true_pKd": 3.0,
+      "pred_pKd": 3.5993,
+      "error": 0.5993,
+      "abs_error": 0.5993
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 22,
+      "true_pKd": 7.5528,
+      "pred_pKd": 5.5584,
+      "error": -1.9944,
+      "abs_error": 1.9944
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 23,
+      "true_pKd": 3.2306,
+      "pred_pKd": 3.306,
+      "error": 0.0754,
+      "abs_error": 0.0754
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 24,
+      "true_pKd": 4.4559,
+      "pred_pKd": 3.7457,
+      "error": -0.7102,
+      "abs_error": 0.7102
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 25,
+      "true_pKd": 3.5784,
+      "pred_pKd": 3.2805,
+      "error": -0.2979,
+      "abs_error": 0.2979
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 26,
+      "true_pKd": 4.0,
+      "pred_pKd": 3.2665,
+      "error": -0.7335,
+      "abs_error": 0.7335
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 27,
+      "true_pKd": 3.6162,
+      "pred_pKd": 3.7421,
+      "error": 0.126,
+      "abs_error": 0.126
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 28,
+      "true_pKd": 4.7212,
+      "pred_pKd": 4.7982,
+      "error": 0.077,
+      "abs_error": 0.077
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 29,
+      "true_pKd": 3.9788,
+      "pred_pKd": 3.9453,
+      "error": -0.0335,
+      "abs_error": 0.0335
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 30,
+      "true_pKd": 3.9101,
+      "pred_pKd": 2.9886,
+      "error": -0.9215,
+      "abs_error": 0.9215
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 31,
+      "true_pKd": 3.0,
+      "pred_pKd": 3.3053,
+      "error": 0.3053,
+      "abs_error": 0.3053
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 32,
+      "true_pKd": 7.0,
+      "pred_pKd": 4.5644,
+      "error": -2.4356,
+      "abs_error": 2.4356
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 33,
+      "true_pKd": 3.8447,
+      "pred_pKd": 3.7202,
+      "error": -0.1245,
+      "abs_error": 0.1245
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 34,
+      "true_pKd": 3.1759,
+      "pred_pKd": 3.7771,
+      "error": 0.6012,
+      "abs_error": 0.6012
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 35,
+      "true_pKd": 3.6326,
+      "pred_pKd": 3.9482,
+      "error": 0.3155,
+      "abs_error": 0.3155
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 36,
+      "true_pKd": 6.1549,
+      "pred_pKd": 4.958,
+      "error": -1.1969,
+      "abs_error": 1.1969
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 37,
+      "true_pKd": 3.0,
+      "pred_pKd": 3.3254,
+      "error": 0.3254,
+      "abs_error": 0.3254
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 38,
+      "true_pKd": 3.6091,
+      "pred_pKd": 3.534,
+      "error": -0.0751,
+      "abs_error": 0.0751
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 39,
+      "true_pKd": 4.4318,
+      "pred_pKd": 4.1741,
+      "error": -0.2577,
+      "abs_error": 0.2577
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 40,
+      "true_pKd": 5.5528,
+      "pred_pKd": 4.4659,
+      "error": -1.0869,
+      "abs_error": 1.0869
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 41,
+      "true_pKd": 6.9031,
+      "pred_pKd": 5.5929,
+      "error": -1.3102,
+      "abs_error": 1.3102
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 42,
+      "true_pKd": 5.8539,
+      "pred_pKd": 4.7679,
+      "error": -1.086,
+      "abs_error": 1.086
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 43,
+      "true_pKd": 3.8633,
+      "pred_pKd": 4.085,
+      "error": 0.2218,
+      "abs_error": 0.2218
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 44,
+      "true_pKd": 4.6778,
+      "pred_pKd": 4.3096,
+      "error": -0.3682,
+      "abs_error": 0.3682
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 45,
+      "true_pKd": 3.4437,
+      "pred_pKd": 4.0983,
+      "error": 0.6546,
+      "abs_error": 0.6546
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 46,
+      "true_pKd": 3.3575,
+      "pred_pKd": 3.4716,
+      "error": 0.1141,
+      "abs_error": 0.1141
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 47,
+      "true_pKd": 4.585,
+      "pred_pKd": 3.7128,
+      "error": -0.8722,
+      "abs_error": 0.8722
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 48,
+      "true_pKd": 3.6861,
+      "pred_pKd": 3.9838,
+      "error": 0.2977,
+      "abs_error": 0.2977
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 49,
+      "true_pKd": 5.699,
+      "pred_pKd": 4.0274,
+      "error": -1.6716,
+      "abs_error": 1.6716
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 50,
+      "true_pKd": 6.5229,
+      "pred_pKd": 4.5911,
+      "error": -1.9318,
+      "abs_error": 1.9318
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 51,
+      "true_pKd": 3.3706,
+      "pred_pKd": 3.5526,
+      "error": 0.182,
+      "abs_error": 0.182
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 52,
+      "true_pKd": 3.6383,
+      "pred_pKd": 3.0882,
+      "error": -0.55,
+      "abs_error": 0.55
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 53,
+      "true_pKd": 3.301,
+      "pred_pKd": 3.2092,
+      "error": -0.0918,
+      "abs_error": 0.0918
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 54,
+      "true_pKd": 2.5376,
+      "pred_pKd": 3.8802,
+      "error": 1.3426,
+      "abs_error": 1.3426
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 55,
+      "true_pKd": 6.0,
+      "pred_pKd": 4.8134,
+      "error": -1.1866,
+      "abs_error": 1.1866
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 56,
+      "true_pKd": 6.699,
+      "pred_pKd": 4.5825,
+      "error": -2.1165,
+      "abs_error": 2.1165
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 57,
+      "true_pKd": 3.5229,
+      "pred_pKd": 3.3854,
+      "error": -0.1374,
+      "abs_error": 0.1374
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 58,
+      "true_pKd": 5.301,
+      "pred_pKd": 4.6042,
+      "error": -0.6969,
+      "abs_error": 0.6969
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 59,
+      "true_pKd": 3.0915,
+      "pred_pKd": 3.2414,
+      "error": 0.1499,
+      "abs_error": 0.1499
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 60,
+      "true_pKd": 4.7447,
+      "pred_pKd": 3.8131,
+      "error": -0.9316,
+      "abs_error": 0.9316
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 61,
+      "true_pKd": 4.5086,
+      "pred_pKd": 3.5322,
+      "error": -0.9765,
+      "abs_error": 0.9765
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 62,
+      "true_pKd": 4.2218,
+      "pred_pKd": 3.2194,
+      "error": -1.0024,
+      "abs_error": 1.0024
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 63,
+      "true_pKd": 7.3979,
+      "pred_pKd": 4.4325,
+      "error": -2.9655,
+      "abs_error": 2.9655
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 64,
+      "true_pKd": 3.0044,
+      "pred_pKd": 3.7502,
+      "error": 0.7458,
+      "abs_error": 0.7458
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 65,
+      "true_pKd": 3.0,
+      "pred_pKd": 4.5195,
+      "error": 1.5195,
+      "abs_error": 1.5195
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 66,
+      "true_pKd": 6.2218,
+      "pred_pKd": 4.5365,
+      "error": -1.6853,
+      "abs_error": 1.6853
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 67,
+      "true_pKd": 3.2269,
+      "pred_pKd": 3.3797,
+      "error": 0.1528,
+      "abs_error": 0.1528
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 68,
+      "true_pKd": 4.284,
+      "pred_pKd": 4.3739,
+      "error": 0.0899,
+      "abs_error": 0.0899
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 69,
+      "true_pKd": 3.6696,
+      "pred_pKd": 2.9814,
+      "error": -0.6882,
+      "abs_error": 0.6882
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 70,
+      "true_pKd": 6.0,
+      "pred_pKd": 4.2269,
+      "error": -1.7731,
+      "abs_error": 1.7731
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 71,
+      "true_pKd": 7.2218,
+      "pred_pKd": 5.4555,
+      "error": -1.7663,
+      "abs_error": 1.7663
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 72,
+      "true_pKd": 3.8069,
+      "pred_pKd": 3.4266,
+      "error": -0.3803,
+      "abs_error": 0.3803
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 73,
+      "true_pKd": 5.0969,
+      "pred_pKd": 4.5309,
+      "error": -0.5661,
+      "abs_error": 0.5661
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 74,
+      "true_pKd": 3.757,
+      "pred_pKd": 3.5141,
+      "error": -0.2428,
+      "abs_error": 0.2428
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 75,
+      "true_pKd": 3.9318,
+      "pred_pKd": 2.8172,
+      "error": -1.1146,
+      "abs_error": 1.1146
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 76,
+      "true_pKd": 3.301,
+      "pred_pKd": 3.2928,
+      "error": -0.0082,
+      "abs_error": 0.0082
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 77,
+      "true_pKd": 3.618,
+      "pred_pKd": 3.2228,
+      "error": -0.3952,
+      "abs_error": 0.3952
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 78,
+      "true_pKd": 3.5513,
+      "pred_pKd": 2.8604,
+      "error": -0.6909,
+      "abs_error": 0.6909
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 79,
+      "true_pKd": 4.0,
+      "pred_pKd": 3.2665,
+      "error": -0.7335,
+      "abs_error": 0.7335
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 80,
+      "true_pKd": 3.0,
+      "pred_pKd": 3.257,
+      "error": 0.257,
+      "abs_error": 0.257
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 81,
+      "true_pKd": 4.0969,
+      "pred_pKd": 4.2784,
+      "error": 0.1815,
+      "abs_error": 0.1815
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 82,
+      "true_pKd": 3.6021,
+      "pred_pKd": 3.639,
+      "error": 0.037,
+      "abs_error": 0.037
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 83,
+      "true_pKd": 3.3778,
+      "pred_pKd": 3.6845,
+      "error": 0.3067,
+      "abs_error": 0.3067
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 84,
+      "true_pKd": 7.699,
+      "pred_pKd": 4.4229,
+      "error": -3.276,
+      "abs_error": 3.276
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 85,
+      "true_pKd": 4.6576,
+      "pred_pKd": 3.9107,
+      "error": -0.7469,
+      "abs_error": 0.7469
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 86,
+      "true_pKd": 3.5114,
+      "pred_pKd": 4.3404,
+      "error": 0.829,
+      "abs_error": 0.829
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 87,
+      "true_pKd": 3.7033,
+      "pred_pKd": 3.2502,
+      "error": -0.4531,
+      "abs_error": 0.4531
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 88,
+      "true_pKd": 4.1675,
+      "pred_pKd": 3.1952,
+      "error": -0.9722,
+      "abs_error": 0.9722
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 89,
+      "true_pKd": 3.2565,
+      "pred_pKd": 3.5695,
+      "error": 0.313,
+      "abs_error": 0.313
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 90,
+      "true_pKd": 3.4425,
+      "pred_pKd": 3.1679,
+      "error": -0.2746,
+      "abs_error": 0.2746
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 91,
+      "true_pKd": 3.7595,
+      "pred_pKd": 3.056,
+      "error": -0.7035,
+      "abs_error": 0.7035
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 92,
+      "true_pKd": 5.8239,
+      "pred_pKd": 5.4555,
+      "error": -0.3684,
+      "abs_error": 0.3684
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 93,
+      "true_pKd": 3.5361,
+      "pred_pKd": 2.9798,
+      "error": -0.5563,
+      "abs_error": 0.5563
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 94,
+      "true_pKd": 3.5607,
+      "pred_pKd": 3.542,
+      "error": -0.0187,
+      "abs_error": 0.0187
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 95,
+      "true_pKd": 4.1612,
+      "pred_pKd": 4.2663,
+      "error": 0.1052,
+      "abs_error": 0.1052
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 96,
+      "true_pKd": 6.585,
+      "pred_pKd": 5.203,
+      "error": -1.382,
+      "abs_error": 1.382
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 97,
+      "true_pKd": 4.4559,
+      "pred_pKd": 4.2149,
+      "error": -0.2411,
+      "abs_error": 0.2411
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 98,
+      "true_pKd": 4.4089,
+      "pred_pKd": 4.1684,
+      "error": -0.2406,
+      "abs_error": 0.2406
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 99,
+      "true_pKd": 6.0969,
+      "pred_pKd": 4.4395,
+      "error": -1.6574,
+      "abs_error": 1.6574
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 100,
+      "true_pKd": 4.3665,
+      "pred_pKd": 4.3293,
+      "error": -0.0372,
+      "abs_error": 0.0372
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 101,
+      "true_pKd": 6.301,
+      "pred_pKd": 4.6979,
+      "error": -1.6031,
+      "abs_error": 1.6031
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 102,
+      "true_pKd": 6.3979,
+      "pred_pKd": 4.4337,
+      "error": -1.9642,
+      "abs_error": 1.9642
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 103,
+      "true_pKd": 3.0,
+      "pred_pKd": 4.5252,
+      "error": 1.5252,
+      "abs_error": 1.5252
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 104,
+      "true_pKd": 7.0,
+      "pred_pKd": 4.4481,
+      "error": -2.5519,
+      "abs_error": 2.5519
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 105,
+      "true_pKd": 3.6498,
+      "pred_pKd": 3.4146,
+      "error": -0.2352,
+      "abs_error": 0.2352
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 106,
+      "true_pKd": 6.3979,
+      "pred_pKd": 4.8869,
+      "error": -1.511,
+      "abs_error": 1.511
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 107,
+      "true_pKd": 3.6216,
+      "pred_pKd": 3.2686,
+      "error": -0.353,
+      "abs_error": 0.353
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 108,
+      "true_pKd": 6.0458,
+      "pred_pKd": 4.6499,
+      "error": -1.3959,
+      "abs_error": 1.3959
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 109,
+      "true_pKd": 6.9586,
+      "pred_pKd": 5.4646,
+      "error": -1.494,
+      "abs_error": 1.494
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 110,
+      "true_pKd": 4.699,
+      "pred_pKd": 4.0468,
+      "error": -0.6521,
+      "abs_error": 0.6521
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 111,
+      "true_pKd": 3.2941,
+      "pred_pKd": 3.1656,
+      "error": -0.1286,
+      "abs_error": 0.1286
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 112,
+      "true_pKd": 5.4202,
+      "pred_pKd": 4.483,
+      "error": -0.9372,
+      "abs_error": 0.9372
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 113,
+      "true_pKd": 5.3188,
+      "pred_pKd": 4.7837,
+      "error": -0.5351,
+      "abs_error": 0.5351
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 114,
+      "true_pKd": 5.0458,
+      "pred_pKd": 3.8863,
+      "error": -1.1594,
+      "abs_error": 1.1594
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 115,
+      "true_pKd": 6.1549,
+      "pred_pKd": 4.8506,
+      "error": -1.3043,
+      "abs_error": 1.3043
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 116,
+      "true_pKd": 3.0,
+      "pred_pKd": 2.9469,
+      "error": -0.0531,
+      "abs_error": 0.0531
+    },
+    {
+      "target_rna_id": "Target_3",
+      "sample_idx": 117,
+      "true_pKd": 6.2218,
+      "pred_pKd": 4.5122,
+      "error": -1.7096,
+      "abs_error": 1.7096
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 0,
+      "true_pKd": 5.9586,
+      "pred_pKd": 4.6755,
+      "error": -1.2831,
+      "abs_error": 1.2831
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 1,
+      "true_pKd": 5.6383,
+      "pred_pKd": 5.2022,
+      "error": -0.4361,
+      "abs_error": 0.4361
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 2,
+      "true_pKd": 5.8539,
+      "pred_pKd": 4.5589,
+      "error": -1.295,
+      "abs_error": 1.295
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 3,
+      "true_pKd": 5.8539,
+      "pred_pKd": 4.9478,
+      "error": -0.9061,
+      "abs_error": 0.9061
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 4,
+      "true_pKd": 6.4815,
+      "pred_pKd": 5.1885,
+      "error": -1.2929,
+      "abs_error": 1.2929
+    },
+    {
+      "target_rna_id": "Target_345",
+      "sample_idx": 5,
+      "true_pKd": 6.5686,
+      "pred_pKd": 4.7708,
+      "error": -1.7979,
+      "abs_error": 1.7979
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 0,
+      "true_pKd": 4.8539,
+      "pred_pKd": 5.1458,
+      "error": 0.292,
+      "abs_error": 0.292
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 1,
+      "true_pKd": 5.2218,
+      "pred_pKd": 4.8721,
+      "error": -0.3497,
+      "abs_error": 0.3497
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 2,
+      "true_pKd": 5.9586,
+      "pred_pKd": 4.8783,
+      "error": -1.0803,
+      "abs_error": 1.0803
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 3,
+      "true_pKd": 5.2924,
+      "pred_pKd": 4.8663,
+      "error": -0.4262,
+      "abs_error": 0.4262
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 4,
+      "true_pKd": 5.3979,
+      "pred_pKd": 4.9588,
+      "error": -0.4392,
+      "abs_error": 0.4392
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 5,
+      "true_pKd": 5.9208,
+      "pred_pKd": 4.8539,
+      "error": -1.067,
+      "abs_error": 1.067
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 6,
+      "true_pKd": 4.7212,
+      "pred_pKd": 4.8674,
+      "error": 0.1462,
+      "abs_error": 0.1462
+    },
+    {
+      "target_rna_id": "Target_409",
+      "sample_idx": 7,
+      "true_pKd": 5.1675,
+      "pred_pKd": 4.8256,
+      "error": -0.3419,
+      "abs_error": 0.3419
+    },
+    {
+      "target_rna_id": "Target_411",
+      "sample_idx": 0,
+      "true_pKd": 8.5575,
+      "pred_pKd": 7.3437,
+      "error": -1.2138,
+      "abs_error": 1.2138
+    },
+    {
+      "target_rna_id": "Target_411",
+      "sample_idx": 1,
+      "true_pKd": 8.4559,
+      "pred_pKd": 7.4034,
+      "error": -1.0525,
+      "abs_error": 1.0525
+    },
+    {
+      "target_rna_id": "Target_411",
+      "sample_idx": 2,
+      "true_pKd": 8.0088,
+      "pred_pKd": 7.3743,
+      "error": -0.6345,
+      "abs_error": 0.6345
+    },
+    {
+      "target_rna_id": "Target_411",
+      "sample_idx": 3,
+      "true_pKd": 9.0044,
+      "pred_pKd": 7.3849,
+      "error": -1.6195,
+      "abs_error": 1.6195
+    },
+    {
+      "target_rna_id": "Target_411",
+      "sample_idx": 4,
+      "true_pKd": 6.9281,
+      "pred_pKd": 7.5528,
+      "error": 0.6246,
+      "abs_error": 0.6246
+    },
+    {
+      "target_rna_id": "Target_443",
+      "sample_idx": 0,
+      "true_pKd": 7.301,
+      "pred_pKd": 6.9038,
+      "error": -0.3972,
+      "abs_error": 0.3972
+    },
+    {
+      "target_rna_id": "Target_443",
+      "sample_idx": 1,
+      "true_pKd": 7.301,
+      "pred_pKd": 6.9013,
+      "error": -0.3998,
+      "abs_error": 0.3998
+    },
+    {
+      "target_rna_id": "Target_443",
+      "sample_idx": 2,
+      "true_pKd": 6.5229,
+      "pred_pKd": 6.977,
+      "error": 0.4541,
+      "abs_error": 0.4541
+    },
+    {
+      "target_rna_id": "Target_443",
+      "sample_idx": 3,
+      "true_pKd": 7.0,
+      "pred_pKd": 6.865,
+      "error": -0.135,
+      "abs_error": 0.135
+    },
+    {
+      "target_rna_id": "Target_443",
+      "sample_idx": 4,
+      "true_pKd": 7.2218,
+      "pred_pKd": 7.5178,
+      "error": 0.2959,
+      "abs_error": 0.2959
+    },
+    {
+      "target_rna_id": "Target_63",
+      "sample_idx": 0,
+      "true_pKd": 6.0237,
+      "pred_pKd": 5.85,
+      "error": -0.1736,
+      "abs_error": 0.1736
+    },
+    {
+      "target_rna_id": "Target_63",
+      "sample_idx": 1,
+      "true_pKd": 5.6929,
+      "pred_pKd": 5.6239,
+      "error": -0.069,
+      "abs_error": 0.069
+    },
+    {
+      "target_rna_id": "Target_63",
+      "sample_idx": 2,
+      "true_pKd": 5.5658,
+      "pred_pKd": 5.5121,
+      "error": -0.0536,
+      "abs_error": 0.0536
+    },
+    {
+      "target_rna_id": "Target_63",
+      "sample_idx": 3,
+      "true_pKd": 5.6605,
+      "pred_pKd": 5.2102,
+      "error": -0.4503,
+      "abs_error": 0.4503
+    },
+    {
+      "target_rna_id": "Target_63",
+      "sample_idx": 4,
+      "true_pKd": 6.0711,
+      "pred_pKd": 5.9963,
+      "error": -0.0748,
+      "abs_error": 0.0748
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 0,
+      "true_pKd": 4.0,
+      "pred_pKd": 4.2834,
+      "error": 0.2834,
+      "abs_error": 0.2834
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 1,
+      "true_pKd": 4.8239,
+      "pred_pKd": 4.4659,
+      "error": -0.358,
+      "abs_error": 0.358
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 2,
+      "true_pKd": 5.7696,
+      "pred_pKd": 4.1234,
+      "error": -1.6461,
+      "abs_error": 1.6461
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 3,
+      "true_pKd": 4.699,
+      "pred_pKd": 4.3042,
+      "error": -0.3948,
+      "abs_error": 0.3948
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 4,
+      "true_pKd": 5.6021,
+      "pred_pKd": 4.1016,
+      "error": -1.5005,
+      "abs_error": 1.5005
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 5,
+      "true_pKd": 5.0,
+      "pred_pKd": 4.5089,
+      "error": -0.4911,
+      "abs_error": 0.4911
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 6,
+      "true_pKd": 5.8239,
+      "pred_pKd": 4.1277,
+      "error": -1.6963,
+      "abs_error": 1.6963
+    },
+    {
+      "target_rna_id": "Target_64",
+      "sample_idx": 7,
+      "true_pKd": 4.7696,
+      "pred_pKd": 4.0777,
+      "error": -0.6918,
+      "abs_error": 0.6918
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 0,
+      "true_pKd": 7.0,
+      "pred_pKd": 5.6387,
+      "error": -1.3613,
+      "abs_error": 1.3613
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 1,
+      "true_pKd": 7.1203,
+      "pred_pKd": 6.2319,
+      "error": -0.8883,
+      "abs_error": 0.8883
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 2,
+      "true_pKd": 6.0044,
+      "pred_pKd": 6.1893,
+      "error": 0.1849,
+      "abs_error": 0.1849
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 3,
+      "true_pKd": 6.8268,
+      "pred_pKd": 6.6722,
+      "error": -0.1546,
+      "abs_error": 0.1546
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 4,
+      "true_pKd": 5.3979,
+      "pred_pKd": 5.5967,
+      "error": 0.1988,
+      "abs_error": 0.1988
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 5,
+      "true_pKd": 8.2076,
+      "pred_pKd": 6.2118,
+      "error": -1.9958,
+      "abs_error": 1.9958
+    },
+    {
+      "target_rna_id": "Target_99",
+      "sample_idx": 6,
+      "true_pKd": 6.4949,
+      "pred_pKd": 6.41,
+      "error": -0.0848,
+      "abs_error": 0.0848
+    }
+  ]
+}
